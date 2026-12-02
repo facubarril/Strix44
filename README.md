@@ -12,6 +12,9 @@ encoder, so the trackpad is optional.
 Everything you need to build one is in this repository: the STLs, the editable
 CAD, firmware you can flash today and the ZMK config you can change tomorrow.
 
+This is a non-commercial, source-available project. You are welcome to build,
+study and adapt it under the license and third-party notices below.
+
 Once it is built you do not reflash it to change the layout: the keymap is
 live-editable from [ZMK Studio](https://zmk.studio) over USB.
 
@@ -340,18 +343,37 @@ fresh flash or after a settings reset.
 The keymap is live-editable, and that is the biggest quality-of-life feature of
 this build: no toolchain, no rebuild, no reflash to move a key.
 
-1. Plug the **left** half into USB.
-2. Open [zmk.studio](https://zmk.studio) in a Chromium-based browser — Chrome,
-   Edge or Brave. It uses Web Serial, which Firefox does not implement.
-3. Click connect, pick the port, and edit the layers. Every change is written to
-   the board as you make it, so it survives a reboot or a battery swap.
+There are two clients, and they come from the same place:
+
+- **Web app:** [zmk.studio](https://zmk.studio) opened in a Chromium-based
+  browser — Chrome, Edge or Brave. It needs Web Serial over USB and Web
+  Bluetooth for the wireless link; Firefox implements neither.
+- **Desktop app:** from [zmk.studio/download](https://zmk.studio/download), for
+  Linux, macOS and Windows.
+
+Either way you talk to the **left** half, which is the central. The right half is
+a peripheral and has nothing to connect to.
+
+**Over USB** — plug the left half in, pick the serial port, edit. This is the
+path that works everywhere, on both clients.
+
+**Over Bluetooth** — pair the left half with the computer as usual, then connect
+Studio to it over BLE. The desktop app can do that on all three platforms; the
+web app only on Linux. The ZMK docs keep the current
+[capability table](https://zmk.dev/docs/features/studio#capabilities).
+
+Every change is written to the board as you make it, so it survives a reboot or
+a battery swap.
 
 Two things that trip people up:
 
-- **USB only.** Studio talks to the central over its USB serial link, so the left
-  half has to be plugged in. There is nothing to connect to over Bluetooth.
+- **One endpoint at a time.** If the left half is connected over both USB and
+  Bluetooth, Studio and the keyboard should be on the same one. The easy route
+  is USB: with the cable in, the keyboard types over USB and Studio is talking
+  to that same link.
 - **`studio_unlock`.** If the editor says the keyboard is locked, the `RAI` layer
-  has a `studio_unlock` key on both thumb clusters.
+  has a `studio_unlock` key on both thumb clusters. Studio re-locks itself when
+  you disconnect.
 
 A `settings_reset` wipes the Studio edits together with the BLE bonds, and the
 keymap falls back to the compiled-in default.
@@ -394,9 +416,13 @@ it with a multimeter are in
 
 ## License
 
-Everything in this repository is released under
-[CC BY-NC-SA 4.0](LICENSE): you may share and adapt it for non-commercial
-purposes, as long as you credit the author and keep the same license.
+The original Strix44 hardware design, CAD, STL files, documentation and images
+are released under [CC BY-NC-SA 4.0](LICENSE): you may share and adapt them for
+non-commercial purposes, as long as you credit the author and keep the same
+license.
 
-The keycap models are a remix of the Nijuni keycaps by Dr. Agon Smith. If you
-reuse them, follow the original's license as well.
+The firmware includes ZMK, the Cirque driver module and other third-party
+components. Those components remain under their original licenses; this
+repository does not relicense them. The keycap models are a remix of the Nijuni
+keycaps by Dr. Agon Smith. If you reuse them, follow the original's license as
+well.

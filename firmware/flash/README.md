@@ -52,10 +52,15 @@ half charge.
 
 ## ZMK Studio
 
-Connect the **left** half over USB, open [zmk.studio](https://zmk.studio) in a
-Chromium-based browser (Chrome, Edge or Brave — it needs Web Serial) and click
-connect. You can edit the layers live and the changes are stored on the board.
-This is the recommended way to change the layout: no rebuild, no flash.
+Connect the **left** half and open [zmk.studio](https://zmk.studio) in a
+Chromium-based browser (Chrome, Edge or Brave) — or install the desktop app from
+[zmk.studio/download](https://zmk.studio/download). You can edit the layers live
+and the changes are stored on the board. This is the recommended way to change
+the layout: no rebuild, no flash.
+
+Over USB, pick the serial port. Over Bluetooth, pair the left half as usual and
+connect Studio to it over BLE — the desktop app does that on any platform, the
+web app only on Linux.
 
 The `RAI` layer has a `studio_unlock` key on both thumb clusters, in case the
 editor asks you to unlock.
