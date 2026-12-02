@@ -45,3 +45,8 @@ unless you decide it is. The names survive edits, so the fastest way to find
 the one you care about is to change a value, watch what moves, and undo.
 
 There is no unit system to convert: the document is in millimetres throughout.
+
+---
+
+*Written with AI assistance, like the rest of the docs here. It may contain
+mistakes: check it against your own build.*

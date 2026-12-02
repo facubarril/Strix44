@@ -6,6 +6,10 @@
 
   <g font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
 
+    <!-- Half badge -->
+    <rect x="622" y="18" width="106" height="24" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text x="675" y="35" font-size="12" font-weight="600" fill="#57606a" text-anchor="middle">RIGHT HALF</text>
+
     <!-- Column labels -->
     <g text-anchor="middle" font-size="15" font-weight="600" fill="#b45309" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
       <text x="157" y="56">D0</text>
@@ -120,7 +124,7 @@
 
     <!-- Note -->
     <line x1="32" y1="428" x2="728" y2="428" stroke="#eaeef2" stroke-width="1"/>
-    <text x="32" y="452" font-size="14" fill="#57606a">Both halves use these pins. D0 is the inner (index) column on each; the left half is</text>
-    <text x="32" y="472" font-size="14" fill="#57606a">mirrored, so its columns run the other way round. Diode bands face the column.</text>
+    <text x="32" y="452" font-size="14" fill="#57606a">Right half. D0 is the inner (index) column and D5 the pinky; the left half uses</text>
+    <text x="32" y="472" font-size="14" fill="#57606a">the same pins with the columns mirrored. Diode bands face the column.</text>
   </g>
 </svg>

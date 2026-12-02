@@ -30,7 +30,7 @@ same firmware. If they do not:
 
 1. Flash `settings_reset` on **both** halves.
 2. Flash the real firmware back on both.
-3. Power-cycle both (switch off, switch on).
+3. Power-cycle both (power off, power on).
 
 `settings_reset` wipes the stored BLE bonds and the ZMK Studio edits. The
 keymap reverts to the compiled-in default, which is what you want when a board
@@ -41,7 +41,7 @@ To pair with a new computer, hold the `BT_CLR` key on the `LOW` layer, then use
 
 ## Charging
 
-**The power switch must be ON to charge.** The switch sits in series with the
+**The power button must be latched on to charge.** It sits in series with the
 battery, so with it off the cell is not connected to the charger at all. A
 nice!nano stops charging on its own at 4.2 V, so leaving it plugged in overnight
 is safe.
@@ -52,9 +52,10 @@ half charge.
 
 ## ZMK Studio
 
-Connect the **left** half over USB, open [zmk.studio](https://zmk.studio) and
-click connect. You can edit the layers live and the changes are stored on the
-board. This is the recommended way to change the layout: no rebuild, no flash.
+Connect the **left** half over USB, open [zmk.studio](https://zmk.studio) in a
+Chromium-based browser (Chrome, Edge or Brave — it needs Web Serial) and click
+connect. You can edit the layers live and the changes are stored on the board.
+This is the recommended way to change the layout: no rebuild, no flash.
 
 The `RAI` layer has a `studio_unlock` key on both thumb clusters, in case the
 editor asks you to unlock.
@@ -66,8 +67,13 @@ keeps its registers through a reset button press and a USB unplug. If you are
 flashing to pick up a trackpad driver change, finish with a real power cycle:
 
 ```
-unplug USB → switch OFF → wait 5 s → switch ON
+unplug USB → power off → wait 5 s → power on
 ```
 
 Skipping that step is the difference between the fix applying and the sensor
 staying awake all night.
+
+---
+
+*Written with AI assistance, like the rest of the docs here. It may contain
+mistakes: check it against your own build.*

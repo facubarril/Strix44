@@ -62,3 +62,8 @@ you know what changed: the upstream fork writes `SleepInterval = 255` and the
 trackpad never sleeps, which costs about 28 battery points overnight on the
 right half. The pinned revision fixes it. The full story is in
 [`config/README.md`](config/README.md#the-trackpad-bug-that-never-slept).
+
+---
+
+*The config and the driver patch were written with AI assistance and tested on
+hardware. It may contain mistakes: check it against your own build.*

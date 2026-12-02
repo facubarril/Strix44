@@ -5,11 +5,23 @@
 </p>
 
 **Strix44** is a 44-key split keyboard: three rows of six columns plus four thumb
-keys per half, hand-wired, wireless, and 3D printed. The right half carries a
-Cirque trackpad; the left half has a rotary encoder.
+keys per half, hand-wired, wireless, and 3D printed. The left half has a rotary
+encoder; the right half has a Cirque trackpad. Both halves are prepared for an
+encoder, so the trackpad is optional.
 
 Everything you need to build one is in this repository: the STLs, the editable
 CAD, firmware you can flash today and the ZMK config you can change tomorrow.
+
+Once it is built you do not reflash it to change the layout: the keymap is
+live-editable from [ZMK Studio](https://zmk.studio) over USB.
+
+> [!NOTE]
+> **Written with AI.** The text of these READMEs and the firmware (the ZMK
+> config and the trackpad driver patch) were produced with the help of an AI
+> assistant, working from the author's design, measurements and testing on a
+> real build. The hardware, the CAD and the BOM were checked against that build,
+> but mistakes can still slip through: verify pinouts and part numbers before
+> you order or solder. If you find an error, open an issue.
 
 ## Contents
 
@@ -23,10 +35,11 @@ CAD, firmware you can flash today and the ZMK config you can change tomorrow.
   - [4. Assemble](#4-assemble)
 - [Wiring](#wiring)
   - [Diodes](#diodes)
-  - [Trackpad](#trackpad)
+  - [Trackpad (optional)](#trackpad-optional)
   - [Encoder](#encoder)
-  - [Battery and power switch](#battery-and-power-switch)
+  - [Battery, power and reset](#battery-power-and-reset)
 - [Keymap](#keymap)
+- [ZMK Studio](#zmk-studio)
 - [Trackpad power](#trackpad-power)
 - [Credits](#credits)
 - [License](#license)
@@ -38,12 +51,12 @@ CAD, firmware you can flash today and the ZMK config you can change tomorrow.
 | **Layout** | 3×6 + 4 thumbs per half, 44 keys total, Corne-style stagger |
 | **MCU** | nice!nano v2 (nRF52840), one per half |
 | **Firmware** | ZMK v0.3, wireless split over Bluetooth LE |
-| **Pointing** | Cirque Pinnacle TM040040 trackpad, SPI, right half |
-| **Encoder** | EC11 with push button, left half |
-| **Switches** | Gateron low-profile, MX-compatible stem (standard MX keycaps fit) |
+| **Pointing** | Cirque Pinnacle TM040040 trackpad, SPI, right half (optional) |
+| **Encoder** | EC11 with push button, left half; the right half takes one too |
+| **Switches** | Gateron KS-33 (Low Profile 2.0), MX-compatible stem, 3.2 mm travel |
 | **Case** | 3D printed, M3 heat-set inserts, 165 × 111 × 14 mm per half |
-| **Battery** | 250 mAh LiPo per half |
-| **Layers** | 3, editable in ZMK Studio over USB |
+| **Battery** | 250 mAh LiPo, 411645 cell (4.1 × 16 × 45 mm), one per half |
+| **Layers** | 3, editable live in ZMK Studio over USB, no reflash |
 
 ## Repository layout
 
@@ -67,16 +80,17 @@ the STLs.
 | Qty | Part | Search for | Where |
 | --- | --- | --- | --- |
 | 2 | nice!nano v2 | `nice!nano v2` | [nicekeyboards.com](https://nicekeyboards.com/) · [Typeractive](https://typeractive.xyz/) · [Mechboards](https://mechboards.co.uk/) |
-| 2 | 250 mAh LiPo pouch cell | `lipo 250mah jst ph 2.0` | [AliExpress](https://www.aliexpress.com/w/wholesale-lipo-250mah-jst-ph-2.0.html) · [Adafruit](https://www.adafruit.com/search?q=lipo+250mah) |
-| 44 | Gateron low-profile switches, MX-compatible stem | `gateron low profile 2.0 switch` | [AliExpress](https://www.aliexpress.com/w/wholesale-gateron-low-profile-2.0-switch.html) · [Mechboards](https://mechboards.co.uk/) |
+| 2 | 250 mAh LiPo, 411645 cell (4.1 × 16 × 45 mm) | `lipo 411645 250mah` | [AliExpress](https://www.aliexpress.com/w/wholesale-411645-lipo-battery.html) · [Adafruit](https://www.adafruit.com/search?q=lipo+250mah) |
+| 44 | Gateron KS-33 low-profile switches (Low Profile 2.0), MX-compatible stem | `gateron ks-33` | [AliExpress](https://www.aliexpress.com/w/wholesale-gateron-ks-33.html) · [Gateron](https://www.gateron.com/products/gateron-ks-33-low-profile-20-switch-set) · [Keebio](https://keeb.io/products/gateron-ks-33-low-profile-2-0-switches) |
 | 44 | 1N4148 diodes | `1n4148 diode do-35` | [AliExpress](https://www.aliexpress.com/w/wholesale-1n4148-diode.html) · [LCSC](https://www.lcsc.com/search?q=1N4148) |
-| 1 | Cirque TM040040 trackpad (Pinnacle) | `TM040040` | [Mouser](https://www.mouser.com/c/?q=TM040040) · [AliExpress](https://www.aliexpress.com/w/wholesale-cirque-trackpad-40mm.html) |
-| 1 | EC11 rotary encoder with push button | `ec11 encoder switch` | [AliExpress](https://www.aliexpress.com/w/wholesale-ec11-encoder-switch.html) · [LCSC](https://www.lcsc.com/search?q=EC11) |
-| 1 | SPDT slide switch, for power | `ss12d00 slide switch` | [AliExpress](https://www.aliexpress.com/w/wholesale-ss12d00-slide-switch.html) |
+| 1 | Cirque TM040040 trackpad (Pinnacle), optional | `TM040040` | [Mouser](https://www.mouser.com/c/?q=TM040040) · [AliExpress](https://www.aliexpress.com/w/wholesale-cirque-trackpad-40mm.html) |
+| 1 | EC11 rotary encoder with push button (a second one if you skip the trackpad) | `ec11 encoder switch` | [AliExpress](https://www.aliexpress.com/w/wholesale-ec11-encoder-switch.html) · [LCSC](https://www.lcsc.com/search?q=EC11) |
+| 2 | Latching push button, 8 × 8 mm DPDT (LPB-880), for power | `lpb-880` | [Arlex](https://www.arlex.com.ar/detalle.php?p=LPB-880) · [AliExpress](https://www.aliexpress.com/w/wholesale-8x8-latching-push-button-dpdt.html) |
+| 2 | Tact switch 6 × 6 × 5.1 mm, 2 pins, for reset | `tact switch 6x6x5.1 2 pin` | [AliExpress](https://www.aliexpress.com/w/wholesale-tact-switch-6x6x5-1.html) · [LCSC](https://www.lcsc.com/search?q=6x6x5.1%20tact) |
 | 2 | JST-PH 2.0 plug for the battery | `jst ph 2.0 2 pin` | [AliExpress](https://www.aliexpress.com/w/wholesale-jst-ph-2.0-2-pin.html) |
 | 10 | M3 × 3 × 4 heat-set inserts (5 per half) | `m3 heat set insert 3x4` | [AliExpress](https://www.aliexpress.com/w/wholesale-m3-heat-set-insert-3x4.html) |
 | 10 | M3 × 7 mm screws | `m3 7mm screw` | [AliExpress](https://www.aliexpress.com/w/wholesale-m3-7mm-screw.html) |
-| — | 24–28 AWG wire, solder, optional 2.54 mm headers | `28 awg silicone wire` | [AliExpress](https://www.aliexpress.com/w/wholesale-28-awg-silicone-wire.html) |
+| — | 24–28 AWG wire, solder | `28 awg silicone wire` | [AliExpress](https://www.aliexpress.com/w/wholesale-28-awg-silicone-wire.html) |
 
 The links are searches, not specific listings: stock and prices move, and most
 of these parts come from many sellers. Swap in the exact listing once you find
@@ -84,27 +98,42 @@ one you like.
 
 ### Sourcing notes
 
-- **Switches.** Gateron low-profile exists in two generations with different
-  stems. You need the one with the **MX-compatible stem**, the same one MX
-  keycaps fit; the older generation uses a smaller stem and the keycaps here
-  will not seat. If the listing does not say "MX compatible", assume it is not.
+- **nice!nano.** It goes in **without headers**: there is no room in the case for
+  a socketed controller. Solder the wires straight to the pads, or use the
+  castellated edges if you prefer. If you bought a board with headers already
+  soldered on, desolder them before you start.
+- **Switches.** Gateron low-profile exists in two generations, and only one fits:
+  the **KS-33** (sold as *Low Profile 2.0*). It has a standard MX cross stem, so
+  MX keycaps work, and it is what the plate cutouts are sized for. The older
+  KS-27 (*Low Profile 1.0*) has a smaller stem and a different footprint, and
+  Kailh Choc does not fit either. If the listing does not say KS-33, assume it is
+  not.
 - **Trackpad.** It must be the **Pinnacle** ASIC. The 40 mm round GlidePoint
   modules also exist in I2C-only and older-controller variants, which the driver
   will not talk to. Check that the listing says SPI, and check what comes in the
   box: most ship as a bare flex cable, so you need either a 12-pin 0.5 mm FFC
   connector or a steady hand to solder the flex directly.
-- **Battery.** Cheap pouch cells often arrive with the JST-PH wires swapped.
-  Check the polarity with a multimeter before plugging anything in; reversed
-  polarity destroys the nice!nano. Also measure the cell, "250 mAh" packs vary
-  a lot in size and the bay is not generous.
-- **Inserts.** The pockets are 3.8 mm, so a 4 mm insert is a press fit before
-  you melt it in. Too loose and it spins; too tight and it cracks the boss.
+- **Battery.** The bay is cut around the **411645** pouch cell: 4.1 mm thick,
+  16 mm wide, 45 mm long, about 47 mm with the wires folded back. Capacity is a
+  bad guide here — a "250 mAh" pack in any other size will not fit — so match the
+  cell code. Cheap cells often arrive with the JST-PH wires swapped; check the
+  polarity with a multimeter before plugging anything in, because reversed
+  polarity destroys the nice!nano.
+- **Power button.** The LPB-880 is a **latching** push button (press on, press
+  again off), 8 × 8 mm, DPDT. It is not a slide switch. You use one pole and
+  leave the other three pins unconnected; any 8 × 8 mm latching DPDT button will
+  do if you cannot find that exact part.
+- **Reset button.** A 6 × 6 × 5.1 mm tact switch with **two** legs, soldered
+  across the reset pads on the back of the nice!nano. The four-leg version is
+  the common one but it does not sit flat on the pads.
 - **Diodes.** Either package works. Through-hole is easier for a hand-wired
   build; SMD works if you bend the legs flat against the switch.
-- **Inserts and screws.** Each half has five M3 insert positions: three hold
-  the switch plate down, and two in the base are free for angled feet or other
-  accessories. Only the three are needed to close the case, so the 10 + 10 in
-  the table covers both halves with spares.
+- **Inserts and screws.** The pockets are 3.8 mm, so a 4 mm insert is a press
+  fit before you melt it in: too loose and it spins, too tight and it cracks the
+  boss. Each half has five positions — three hold the switch plate down, two in
+  the base are free for angled feet or other accessories — but only the three
+  are needed to close the case, so the 10 + 10 in the table covers both halves
+  with spares.
 
 ## Build
 
@@ -112,11 +141,15 @@ one you like.
 
 Each half needs a base, a switch plate, and the two button caps. The left half
 adds the encoder knob, the right half the trackpad stopper — see
-[`stls/README.md`](stls/README.md) for the per-half list, orientation and
-support notes.
+[`stls/README.md`](stls/README.md) for the per-half list and the print settings.
 
-Keycaps are printed from the OrcaSlicer project in `stls/keycaps/`. One half is
-23 caps (22 keys plus a spare) on two plates; print the project twice.
+Nothing needs supports: the only preparation is turning the parts over, and
+[`stls/README.md`](stls/README.md) has a screenshot of the plate with every piece
+in its print orientation.
+
+Keycaps are printed from the OrcaSlicer project in `stls/keycaps/`, on their
+side and with the tree supports already painted. One half is 23 caps (22 keys
+plus a spare) on two plates; print the project twice.
 
 ### 2. Wire it
 
@@ -163,7 +196,13 @@ overlay lists them backwards — because the two halves are physically mirrored.
 Solder them the same way and the firmware takes care of the rest.
 
 <p align="center">
-  <img src="assets/wiring-matrix.svg" alt="Matrix pin map: rows D6 to D9, columns D0 to D5" width="100%">
+  <img src="assets/wiring-matrix.svg" alt="Right half matrix: D0 is the index column, D5 the pinky, rows D6 to D9" width="100%">
+</p>
+
+The left half is the same matrix, mirrored:
+
+<p align="center">
+  <img src="assets/wiring-matrix-left.svg" alt="Left half matrix: D5 is the pinky column, D0 the index, rows D6 to D9" width="100%">
 </p>
 
 | Signal | Pins | Notes |
@@ -202,10 +241,19 @@ Getting one diode backwards does not break the keyboard — it makes exactly one
 key dead while every other key in its row and column works. That is the first
 thing to check if a single key does nothing.
 
-### Trackpad
+### Trackpad (optional)
 
-The trackpad lives on the right half and talks SPI. It is the only part with no
-reset line, which matters later (see [Trackpad power](#trackpad-power)).
+The trackpad lives on the right half and talks SPI. It is optional: both halves
+have the mounting points and the free pins for a rotary encoder, so you can
+leave it out and put a second encoder on the right instead.
+
+Doing that is a wiring change plus a small config change: the shipped right-half
+firmware has no encoder node. `D19`, `D20` and `D21` are free once the trackpad
+is not wired, and the encoder block in `strix44_left.overlay` is the template to
+copy into `strix44_right.overlay`.
+
+The trackpad is the only part with no reset line, which matters later (see
+[Trackpad power](#trackpad-power)).
 
 <p align="center">
   <img src="assets/wiring-trackpad.svg" alt="Cirque trackpad wiring: VDD to 3V3, GND to GND, SCK to D15, SI to D16, SO to D14, SS to D18, DR to D19" width="100%">
@@ -227,7 +275,8 @@ phantom movement.
 
 ### Encoder
 
-The encoder is on the left half only, and it is not part of the matrix:
+The encoder is not part of the matrix. It needs three pins, and they are the
+same three on either half:
 
 | Encoder | nice!nano | |
 | --- | --- | --- |
@@ -237,47 +286,75 @@ The encoder is on the left half only, and it is not part of the matrix:
 | `C` (common) | `GND` | |
 | push, other leg | `GND` | |
 
-The push button is wired as a direct GPIO key in the shield overlay, so it gets
-its own matrix position, `RC(4,0)`, outside the 4×6 grid. In the keymap it is
-bound to `C_MUTE`, so pressing the knob mutes the host.
+The push button is wired as a direct GPIO key in the shield overlay — on the
+left half in the shipped firmware — so it gets its own matrix position, `RC(4,0)`,
+outside the 4×6 grid. In the keymap it is bound to `C_MUTE`, so pressing the knob
+mutes the host.
 
-### Battery and power switch
+### Battery, power and reset
 
-The switch goes **in series with the battery positive**:
+The power button is latching, and it goes **in series with the battery
+positive**:
 
 ```
-battery +  ──[ slide switch ]──  B+ pad
-battery −  ─────────────────────  GND pad
+battery +  ──[ LPB-880, one pole ]──  B+ pad
+battery −  ─────────────────────────  GND pad
 ```
 
-Do not use the JST connector on the board together with a switch: the connector
-and the `B+`/`GND` pads are the same net, so the board would stay powered with
-the switch off. Pick one. The `B+`/`GND` pads are the ones that let you switch
-the power.
+Press to latch it on, press again to latch it off. It is DPDT, so use one pole
+(common plus one throw) and leave the other three pins unconnected.
+
+Do not use the JST connector on the board together with the button: the
+connector and the `B+`/`GND` pads are the same net, so the board would stay
+powered with the button off. Pick one. The `B+`/`GND` pads are the ones that let
+you switch the power.
+
+The reset switch is a 6 × 6 × 5.1 mm tact switch soldered across the two reset
+pads on the back of the nice!nano. The printed `Reset Btn.stl` is the cap that
+reaches it through the case, so you can double-tap reset to enter the bootloader
+without opening the keyboard.
 
 ## Keymap
 
-Three layers: `BAS`, `LOW` and `RAI`. The `LOW` layer holds the number row and
-the Bluetooth controls, `RAI` holds the symbols.
+Three layers: `BAS`, `LOW` and `RAI`. The `LOW` layer holds the number row, the
+arrows and the Bluetooth controls; `RAI` holds the symbols.
 
-```
-|  TAB |  Q  |  W  |  E  |  R  |  T  |   |  Y  |  U   |  I  |  O  |  P  | BKSP |
-| CTRL |  A  |  S  |  D  |  F  |  G  |   |  H  |  J   |  K  |  L  |  ;  |  '   |
-| SHFT |  Z  |  X  |  C  |  V  |  B  |   |  N  |  M   |  ,  |  .  |  /  | ESC  |
-                |LALT | GUI | SPC | LWR |   | RSE | ENT  | ALT |RGUI |
-```
+<p align="center">
+  <img src="assets/keymap.svg" alt="The three layers: BAS with letters, LOW with numbers, arrows and Bluetooth, RAI with symbols" width="100%">
+</p>
 
 The thumbs on the left are `LALT`, `LGUI`, `SPACE`, `LWR` from outside in; on
-the right, `RSE`, `ENT`, `RALT`, `RGUI` from inside out. The encoder's push
-button is the ninth position of that bottom row: `MUTE`.
+the right, `RSE`, `ENT`, `RALT`, `RGUI` from inside out. The small key to the
+right of each panel is the encoder push, `RC(4,0)`, outside the matrix: `MUTE`
+on every layer, because the other two layers pass it through.
 
-The encoder does volume up and down on every layer, and its push button is
-`C_MUTE` on every layer.
+Turning the encoder does volume up and down on every layer.
 
-You do not need to edit the keymap file to change the layout: connect the left
-half over USB, open [ZMK Studio](https://zmk.studio), and edit the layers live.
-Changes are stored on the board. The file in `firmware/config/config/strix44.keymap`
-is the compiled-in default, used on a fresh flash or after a settings reset.
+You do not need to edit the keymap file to change the layout: see
+[ZMK Studio](#zmk-studio) below. The file in
+`firmware/config/config/strix44.keymap` is the compiled-in default, used on a
+fresh flash or after a settings reset.
+
+## ZMK Studio
+
+The keymap is live-editable, and that is the biggest quality-of-life feature of
+this build: no toolchain, no rebuild, no reflash to move a key.
+
+1. Plug the **left** half into USB.
+2. Open [zmk.studio](https://zmk.studio) in a Chromium-based browser — Chrome,
+   Edge or Brave. It uses Web Serial, which Firefox does not implement.
+3. Click connect, pick the port, and edit the layers. Every change is written to
+   the board as you make it, so it survives a reboot or a battery swap.
+
+Two things that trip people up:
+
+- **USB only.** Studio talks to the central over its USB serial link, so the left
+  half has to be plugged in. There is nothing to connect to over Bluetooth.
+- **`studio_unlock`.** If the editor says the keyboard is locked, the `RAI` layer
+  has a `studio_unlock` key on both thumb clusters.
+
+A `settings_reset` wipes the Studio edits together with the BLE bonds, and the
+keymap falls back to the compiled-in default.
 
 ## Trackpad power
 

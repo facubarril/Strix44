@@ -1,9 +1,8 @@
 # Printable parts
 
 Everything here is ready to slice. The models are in millimetres and exported in
-their assembly position, so most of them do **not** sit on the bed when you
-import them — use *Lay on face* in your slicer and check the preview before
-printing.
+their assembly position, so most of them need turning over before they sit on
+the bed — [Case parts](#case-parts) has a screenshot of the plate.
 
 ## What to print per half
 
@@ -11,17 +10,15 @@ printing.
 | --- | :---: | :---: | --- |
 | `L/Base.stl` · `R/Base.stl` | ✓ | ✓ | bottom shell; holds the nice!nano, the battery and the M3 inserts |
 | `L/Matrix.stl` · `R/Matrix.stl` | ✓ | ✓ | switch plate, one per half |
-| `L/On-Off Btn.stl` · `R/On-Off Btn.stl` | ✓ | ✓ | cap for the power slide switch |
-| `L/Reset Btn.stl` · `R/Reset Btn.stl` | ✓ | ✓ | extension that lets you reach the reset button through the case |
-| `Encoder Knob.stl` | ✓ | — | knob for the EC11 |
+| `L/On-Off Btn.stl` · `R/On-Off Btn.stl` | ✓ | ✓ | cap for the latching power button |
+| `L/Reset Btn.stl` · `R/Reset Btn.stl` | ✓ | ✓ | cap that reaches the 6 × 6 mm reset tact switch through the case |
+| `Encoder Knob.stl` | ✓ | ✓ | knob for the EC11; on the right, only if you skip the trackpad |
 | `Trackpad Stopper.stl` | — | ✓ | holds the Cirque module in place |
 
-`L/` and `R/` are not mirror images of each other: the thumb cluster, the
-controller cutout and the switch plate are all different. Print the matching
-pair.
-
-The two halves are otherwise symmetric, so if you want a matched set print one
-half, flip the plate, and check the fit before committing to the second.
+`L/` and `R/` are **mirror images**. The right half was designed first and the
+left one is its mirror, so every part has a counterpart on the other side. They
+ship as two folders only so the file names tell you which side a part goes on:
+print one of each.
 
 ## Case parts
 
@@ -33,16 +30,27 @@ settings work well on an Ender-3 class printer with a 0.4 mm nozzle:
 | Layer height | 0.2 mm |
 | Walls | 3 |
 | Top / bottom shells | 4 |
-| Infill | 20–30 %, gyroid or cubic |
-| Supports | tree/organic, only where the slicer asks |
+| Infill | 20–30 %, gyroid |
+| Supports | none |
 | Material | PLA or PETG |
 
-- **Base:** prints bottom-down, opening up. It is already at z = 0. The M3
-  insert holes are blind pockets; do not enlarge them unless your inserts
-  really do not fit, they are meant to be a press fit before you melt them in.
-- **Matrix:** print flat, exactly as exported. The switch holes are vertical,
-  so no supports are needed inside them; supports are only for the small
-  overhangs at the edges.
+Every part prints without supports. The only preparation is turning the pieces
+over: most are exported in their assembly position, so they arrive standing up
+or on their side. The screenshot below is the right half's set already laid out
+the way it prints — base bottom-down with the opening up, switch plate flat, the
+knob and the stopper face-down, the two button caps upright.
+
+<p align="center">
+  <img src="../assets/print_orientation.png" alt="OrcaSlicer plate with the right half's parts: base, switch plate, encoder knob, trackpad stopper and the two button caps, all turned to sit flat">
+</p>
+
+- **Base:** bottom-down, opening up. It is already at z = 0. The M3 insert holes
+  are blind pockets; do not enlarge them unless your inserts really do not fit,
+  they are meant to be a press fit before you melt them in.
+- **Matrix:** print flat, exactly as exported. The switch holes are vertical, so
+  nothing needs to hold up an overhang. The cutouts are for **Gateron KS-33**
+  (Low Profile 2.0): Choc and standard MX switches have a different footprint
+  and will not clip in.
 - **Buttons and knob:** flat face down, open side up.
 - **Trackpad stopper:** flat face down.
 
@@ -63,8 +71,13 @@ crooked insert makes the plate sit proud on one corner.
 
 The keycaps are a remix of the [Nijuni keycaps by Dr. Agon
 Smith](https://www.printables.com/model/429659-nijuni-ergonomic-sculpted-keycaps-kailh-choc),
-redesigned for MX-compatible stems. The originals are for Kailh Choc — if that
-is what your switches are, get the original instead.
+redesigned for MX-compatible stems — the Gateron KS-33 in the BOM. The originals
+are for Kailh Choc; if that is what your switches are, get the original instead.
+
+The caps print **on their side**, not the way they sit on the keyboard. That
+turns the layer lines vertical, running across the top of the cap instead of
+along it, so the weak direction of the print ends up away from both the stem and
+your fingertip.
 
 | File | Caps per half |
 | --- | --- |
@@ -80,6 +93,14 @@ of them laid out on two plates, oriented, with the supports painted — open it 
 OrcaSlicer, slice it, and print the project twice, once per half. Do not reset
 the support painting: the tree supports are placed by hand under the stems.
 
+<p align="center">
+  <img src="../assets/support_painting.png" alt="A keycap on its side in OrcaSlicer, with the painted support in green under the stem">
+</p>
+
+If your slicer drops the painting, that is what it looks like: one green patch
+under the stem, on the face that would otherwise print in mid-air. Nothing else
+on the cap needs support.
+
 The profile targets an Ender-3 V3 SE with a 0.4 mm nozzle, PLA Matte, 0.1 mm
 layers, 3 walls, 40 % crosshatch infill, a 5 mm outer brim and tree supports at
 30°. The printer profile is named *Custom Pause* and maps pause to `M600`, a
@@ -88,3 +109,8 @@ mind if you slice the project as-is in a single colour.
 
 A 0.1 mm layer height is not decoration: the stem is the part that fails. If a
 cap feels loose, print that one again at 0.08 mm before you blame the switch.
+
+---
+
+*Written with AI assistance, like the rest of the docs here. It may contain
+mistakes: check it against your own build.*

@@ -19,20 +19,32 @@ on page load. Something like this is enough:
 magick photo.jpg -resize '1600x1600>' -strip -interlace Plane -quality 82 out.jpg
 ```
 
+## Slicer screenshots
+
+| File | What it shows |
+| --- | --- |
+| `print_orientation.png` | the right half's case parts on the OrcaSlicer plate, turned the way they print: base bottom-down, switch plate flat, knob and stopper face-down |
+| `support_painting.png` | one keycap on its side, with the painted support in green under the stem |
+
+They come straight out of the slicer, so they are dark. Keep them under ~300 KB
+and leave the background alone: the grid is what makes the orientation readable.
+
 ## Wiring diagrams
 
 | File | What it shows |
 | --- | --- |
-| `wiring-matrix.svg` | the 4×6 matrix of one half: rows `D6`–`D9`, columns `D0`–`D5`, thumb row |
+| `wiring-matrix.svg` | the 4×6 matrix of the right half: rows `D6`–`D9`, columns `D0`–`D5`, thumb row |
+| `wiring-matrix-left.svg` | the same matrix on the left half, columns mirrored (`D5` pinky → `D0` index) |
 | `wiring-rows.svg` | the four row buses, one per row, each ending on its nice!nano pin |
 | `wiring-columns.svg` | the six column buses with the keys of each column, ending on `D0`–`D5` |
 | `wiring-diode.svg` | one key, its diode and the `row2col` direction |
 | `wiring-trackpad.svg` | the Cirque TM040040 to nice!nano pinout |
+| `keymap.svg` | the three layers side by side, with the encoder push outside the matrix |
 
-`wiring-matrix.svg`, `wiring-rows.svg` and `wiring-columns.svg` all use the
-right half as the reference: it is the one whose columns read left to right in
-the devicetree. The left half is mirrored physically, but the pin for a given
-finger is the same.
+`wiring-matrix.svg`, `wiring-matrix-left.svg`, `wiring-rows.svg` and
+`wiring-columns.svg` share the same layout: the right half is the reference,
+where the columns read left to right in the devicetree. The left one is the
+mirror image, same pins, same fingers.
 
 These are hand-written SVG, not exported from a tool: open one in a text editor
 and the coordinates are readable. They have a white background on purpose, so
@@ -47,8 +59,15 @@ checks that they agree.
 Not required, but a build guide is much easier to follow with them:
 
 - a switch soldered to its diode, close enough to see the band;
+- the keycap plate in the slicer, the whole plate rather than one cap;
 - the underside of the plate with the rows and columns finished, before the
   controller goes in;
 - the encoder and its push button wired to `D19`/`D20`/`D21`;
-- the power switch in series with the battery;
+- the power button in series with the battery;
+- the reset tact switch soldered across the nice!nano's reset pads;
 - the finished keyboard on a desk, in use.
+
+---
+
+*Written with AI assistance, like the rest of the docs here. It may contain
+mistakes: check it against your own build.*

@@ -48,7 +48,8 @@ Trackpad pins, mapped to the `pro_micro` aliases:
 | 3V3 / GND | —                | 3.3 V from the nice!nano |
 
 The trackpad has no reset line. It only resets on a power cycle (USB unplugged
-**and** switch off), because its registers survive as long as it has 3.3 V.
+**and** the power button latched off), because its registers survive as long as
+it has 3.3 V.
 
 ## Keymap
 
@@ -183,7 +184,7 @@ fork's `main`, changing the revision is enough.
 ### Traps
 
 - **The registers are volatile.** A board that ran the old firmware keeps
-  `SleepInterval = 255` until a real power cycle (USB out + switch off for 2 s).
+  `SleepInterval = 255` until a real power cycle (USB out + power off for 2 s).
   Flashing is not enough.
 - **Measuring with a multimeter in series distorts the boot.** The shunt can
   prevent the calibration peak and the ASIC ends up in Active, believing there
@@ -213,3 +214,9 @@ Two consequences worth knowing:
   even though the voltage is already dropping.
 - A few points of difference between halves is normal; a gap of 20–30 points
   after a night is not, and points at the trackpad.
+
+---
+
+*This document and the config it describes were written with AI assistance and
+tested on hardware. They may contain mistakes: check them against your own
+build.*
