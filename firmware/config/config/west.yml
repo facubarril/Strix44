@@ -1,0 +1,22 @@
+manifest:
+  defaults:
+    revision: v0.3
+  remotes:
+    - name: zmkfirmware
+      url-base: https://github.com/zmkfirmware
+    - name: facubarril
+      url-base: https://github.com/facubarril
+  projects:
+    - name: zmk
+      remote: zmkfirmware
+      import: app/west.yml
+    # Cirque Pinnacle driver + scroll-wheel support (fork of petejohanson, v0.3-compatible).
+    # 3b231ee+020ffad+75bd546: pin the sleep-mode fix (factory SleepInterval, sleep last,
+    # calibration wait, DR drain) while it
+    # lives on the fix/sleep-readback branch; switch back to a main-branch commit
+    # once it is merged.
+    - name: cirque-input-module
+      remote: facubarril
+      revision: 75bd54619c65675135d7b180fbe38374444421d4
+  self:
+    path: config

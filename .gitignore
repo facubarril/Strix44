@@ -1,0 +1,13 @@
+# OS
+.DS_Store
+Thumbs.db
+._*
+
+# Editors
+.vscode/
+*.swp
+*~
+
+# Slicers leave these next to the models
+*.gcode
+*.3mf.bak

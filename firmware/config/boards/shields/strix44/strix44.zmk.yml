@@ -1,0 +1,13 @@
+file_format: "1"
+id: strix44
+name: Strix44
+type: shield
+requires: [pro_micro]
+features:
+  - keys
+  - encoder
+  - pointer
+  - sleep
+siblings:
+  - strix44_left
+  - strix44_right
