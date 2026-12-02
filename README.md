@@ -1,4 +1,4 @@
-# Strix44
+# Strix44 - Handwired, Wireless, Split keyboard
 
 <p align="center">
   <img src="assets/strix44-pair-angled.jpg" alt="The two halves of the Strix44: a light blue left half with an encoder knob and an orange right half with a Cirque trackpad, both with white keycaps" width="100%">
