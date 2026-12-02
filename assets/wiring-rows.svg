@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" width="760" height="470" role="img" aria-labelledby="rowTitle rowDesc">
+  <title id="rowTitle">Strix44 row wiring to the nice!nano</title>
+  <desc id="rowDesc">Each of the four row wires runs through the switches of that row and ends on one pin: D6 for the top row, D7 for the home row, D8 for the bottom row and D9 for the thumb row.</desc>
+
+  <rect x="0.5" y="0.5" width="759" height="469" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+
+  <g font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+
+    <!-- MCU -->
+    <rect x="596" y="76" width="140" height="328" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text x="666" y="100" font-size="14" font-weight="600" fill="#1f2328" text-anchor="middle">nice!nano</text>
+    <text x="666" y="119" font-size="12" fill="#57606a" text-anchor="middle">right half</text>
+
+    <!-- Row buses -->
+    <g stroke="#2563eb" stroke-width="3" stroke-linecap="round">
+      <line x1="56" y1="150" x2="596" y2="150"/>
+      <line x1="56" y1="220" x2="596" y2="220"/>
+      <line x1="56" y1="290" x2="596" y2="290"/>
+      <line x1="56" y1="360" x2="596" y2="360"/>
+    </g>
+
+    <!-- Pin labels -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="600" fill="#1d4ed8">
+      <text x="612" y="155">D6</text>
+      <text x="612" y="225">D7</text>
+      <text x="612" y="295">D8</text>
+      <text x="612" y="365">D9</text>
+    </g>
+
+    <!-- Row 1 taps: Y U I O P BKSP -->
+    <g stroke="#2563eb" stroke-width="2.5">
+      <line x1="96" y1="150" x2="96" y2="166"/>
+      <line x1="176" y1="150" x2="176" y2="166"/>
+      <line x1="256" y1="150" x2="256" y2="166"/>
+      <line x1="336" y1="150" x2="336" y2="166"/>
+      <line x1="416" y1="150" x2="416" y2="166"/>
+      <line x1="496" y1="150" x2="496" y2="166"/>
+    </g>
+    <g fill="#2563eb">
+      <circle cx="96" cy="166" r="3.5"/><circle cx="176" cy="166" r="3.5"/><circle cx="256" cy="166" r="3.5"/>
+      <circle cx="336" cy="166" r="3.5"/><circle cx="416" cy="166" r="3.5"/><circle cx="496" cy="166" r="3.5"/>
+    </g>
+    <g font-size="11.5" fill="#57606a" text-anchor="middle">
+      <text x="96" y="186">Y</text><text x="176" y="186">U</text><text x="256" y="186">I</text>
+      <text x="336" y="186">O</text><text x="416" y="186">P</text><text x="496" y="186">BKSP</text>
+    </g>
+
+    <!-- Row 2 taps: H J K L ; ' -->
+    <g stroke="#2563eb" stroke-width="2.5">
+      <line x1="96" y1="220" x2="96" y2="236"/>
+      <line x1="176" y1="220" x2="176" y2="236"/>
+      <line x1="256" y1="220" x2="256" y2="236"/>
+      <line x1="336" y1="220" x2="336" y2="236"/>
+      <line x1="416" y1="220" x2="416" y2="236"/>
+      <line x1="496" y1="220" x2="496" y2="236"/>
+    </g>
+    <g fill="#2563eb">
+      <circle cx="96" cy="236" r="3.5"/><circle cx="176" cy="236" r="3.5"/><circle cx="256" cy="236" r="3.5"/>
+      <circle cx="336" cy="236" r="3.5"/><circle cx="416" cy="236" r="3.5"/><circle cx="496" cy="236" r="3.5"/>
+    </g>
+    <g font-size="11.5" fill="#57606a" text-anchor="middle">
+      <text x="96" y="256">H</text><text x="176" y="256">J</text><text x="256" y="256">K</text>
+      <text x="336" y="256">L</text><text x="416" y="256">;</text><text x="496" y="256">'</text>
+    </g>
+
+    <!-- Row 3 taps: N M , . / ESC -->
+    <g stroke="#2563eb" stroke-width="2.5">
+      <line x1="96" y1="290" x2="96" y2="306"/>
+      <line x1="176" y1="290" x2="176" y2="306"/>
+      <line x1="256" y1="290" x2="256" y2="306"/>
+      <line x1="336" y1="290" x2="336" y2="306"/>
+      <line x1="416" y1="290" x2="416" y2="306"/>
+      <line x1="496" y1="290" x2="496" y2="306"/>
+    </g>
+    <g fill="#2563eb">
+      <circle cx="96" cy="306" r="3.5"/><circle cx="176" cy="306" r="3.5"/><circle cx="256" cy="306" r="3.5"/>
+      <circle cx="336" cy="306" r="3.5"/><circle cx="416" cy="306" r="3.5"/><circle cx="496" cy="306" r="3.5"/>
+    </g>
+    <g font-size="11.5" fill="#57606a" text-anchor="middle">
+      <text x="96" y="326">N</text><text x="176" y="326">M</text><text x="256" y="326">,</text>
+      <text x="336" y="326">.</text><text x="416" y="326">/</text><text x="496" y="326">ESC</text>
+    </g>
+
+    <!-- Thumb row taps: RSE ENT RALT RGUI -->
+    <g stroke="#2563eb" stroke-width="2.5">
+      <line x1="96" y1="360" x2="96" y2="376"/>
+      <line x1="176" y1="360" x2="176" y2="376"/>
+      <line x1="256" y1="360" x2="256" y2="376"/>
+      <line x1="336" y1="360" x2="336" y2="376"/>
+    </g>
+    <g fill="#2563eb">
+      <circle cx="96" cy="376" r="3.5"/><circle cx="176" cy="376" r="3.5"/>
+      <circle cx="256" cy="376" r="3.5"/><circle cx="336" cy="376" r="3.5"/>
+    </g>
+    <g font-size="11.5" fill="#57606a" text-anchor="middle">
+      <text x="96" y="396">RSE</text><text x="176" y="396">ENT</text>
+      <text x="256" y="396">RALT</text><text x="336" y="396">RGUI</text>
+    </g>
+    <text x="456" y="396" font-size="11.5" fill="#8c959f" text-anchor="middle">no thumbs here</text>
+
+    <!-- Note -->
+    <line x1="32" y1="424" x2="728" y2="424" stroke="#eaeef2" stroke-width="1"/>
+    <text x="32" y="448" font-size="13.5" fill="#57606a">Four wires, one per row. Each tap is one switch leg; the diode goes from the switch down to its column.</text>
+  </g>
+</svg>

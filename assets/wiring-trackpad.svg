@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 508" width="760" height="508" role="img" aria-labelledby="tpTitle tpDesc">
+  <title id="tpTitle">Cirque trackpad to nice!nano wiring</title>
+  <desc id="tpDesc">The Cirque TM040040 connects over SPI to the right half: SCK to D15, SI to D16, SO to D14, SS to D18 and DR to D19, with 3V3 and GND.</desc>
+
+  <rect x="0.5" y="0.5" width="759" height="507" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+
+  <g font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+
+    <!-- Module -->
+    <rect x="40" y="76" width="170" height="356" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text x="125" y="106" font-size="15" font-weight="600" fill="#1f2328" text-anchor="middle">Cirque Pinnacle</text>
+    <text x="125" y="126" font-size="13" fill="#57606a" text-anchor="middle">TM040040</text>
+
+    <!-- MCU -->
+    <rect x="520" y="76" width="200" height="356" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text x="620" y="106" font-size="15" font-weight="600" fill="#1f2328" text-anchor="middle">nice!nano v2</text>
+    <text x="620" y="126" font-size="13" fill="#57606a" text-anchor="middle">right half</text>
+
+    <!-- Rows -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">
+      <!-- VDD -->
+      <line x1="210" y1="164" x2="520" y2="164" stroke="#dc2626" stroke-width="3"/>
+      <text x="196" y="169" text-anchor="end" fill="#1f2328">VDD</text>
+      <text x="534" y="169" fill="#1f2328">3V3</text>
+      <!-- GND -->
+      <line x1="210" y1="198" x2="520" y2="198" stroke="#8c959f" stroke-width="3"/>
+      <text x="196" y="203" text-anchor="end" fill="#1f2328">GND</text>
+      <text x="534" y="203" fill="#1f2328">GND</text>
+      <!-- SCK -->
+      <line x1="210" y1="232" x2="520" y2="232" stroke="#2563eb" stroke-width="3"/>
+      <text x="196" y="237" text-anchor="end" fill="#1f2328">SCK</text>
+      <text x="534" y="237" fill="#1f2328">D15</text>
+      <!-- SI -->
+      <line x1="210" y1="266" x2="520" y2="266" stroke="#2563eb" stroke-width="3"/>
+      <text x="196" y="271" text-anchor="end" fill="#1f2328">SI</text>
+      <text x="534" y="271" fill="#1f2328">D16</text>
+      <!-- SO -->
+      <line x1="210" y1="300" x2="520" y2="300" stroke="#2563eb" stroke-width="3"/>
+      <text x="196" y="305" text-anchor="end" fill="#1f2328">SO</text>
+      <text x="534" y="305" fill="#1f2328">D14</text>
+      <!-- SS -->
+      <line x1="210" y1="334" x2="520" y2="334" stroke="#2563eb" stroke-width="3"/>
+      <text x="196" y="339" text-anchor="end" fill="#1f2328">SS</text>
+      <text x="534" y="339" fill="#1f2328">D18</text>
+      <!-- DR -->
+      <line x1="210" y1="368" x2="520" y2="368" stroke="#d97706" stroke-width="3"/>
+      <text x="196" y="373" text-anchor="end" fill="#1f2328">DR</text>
+      <text x="534" y="373" fill="#1f2328">D19</text>
+    </g>
+
+    <!-- Notes -->
+    <line x1="32" y1="456" x2="728" y2="456" stroke="#eaeef2" stroke-width="1"/>
+    <text x="32" y="480" font-size="14" fill="#57606a">SPI runs at 1 MHz. SI is the module input, SO its output; SCL, SDA and B1–B3 are unused.</text>
+    <text x="32" y="500" font-size="14" fill="#57606a">No reset line: only a real power cycle clears the Pinnacle's registers.</text>
+  </g>
+</svg>

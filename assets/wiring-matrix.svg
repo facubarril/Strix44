@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 500" width="760" height="500" role="img" aria-labelledby="mtxTitle mtxDesc">
+  <title id="mtxTitle">Strix44 matrix wiring, right half</title>
+  <desc id="mtxDesc">A 4 by 6 matrix per half. Columns are D0 to D5, index finger to pinky. Rows are D6 to D9, top to thumb row.</desc>
+
+  <rect x="0.5" y="0.5" width="759" height="499" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+
+  <g font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+
+    <!-- Column labels -->
+    <g text-anchor="middle" font-size="15" font-weight="600" fill="#b45309" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
+      <text x="157" y="56">D0</text>
+      <text x="239" y="56">D1</text>
+      <text x="321" y="56">D2</text>
+      <text x="403" y="56">D3</text>
+      <text x="485" y="56">D4</text>
+      <text x="567" y="56">D5</text>
+    </g>
+    <g font-size="12" fill="#57606a" text-anchor="middle">
+      <text x="157" y="76">index</text>
+      <text x="239" y="76">index</text>
+      <text x="321" y="76">middle</text>
+      <text x="403" y="76">ring</text>
+      <text x="485" y="76">pinky</text>
+      <text x="567" y="76">pinky</text>
+    </g>
+    <text x="120" y="34" font-size="13" font-weight="600" fill="#57606a">COLUMNS</text>
+
+    <!-- Row labels -->
+    <g text-anchor="end" font-size="15" font-weight="600" fill="#1d4ed8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
+      <text x="100" y="150">D6</text>
+      <text x="100" y="218">D7</text>
+      <text x="100" y="286">D8</text>
+      <text x="100" y="378">D9</text>
+    </g>
+    <g text-anchor="end" font-size="12" fill="#57606a">
+      <text x="100" y="168">top</text>
+      <text x="100" y="236">home</text>
+      <text x="100" y="304">bottom</text>
+      <text x="100" y="396">thumb</text>
+    </g>
+    <text x="42" y="34" font-size="13" font-weight="600" fill="#57606a">ROWS</text>
+
+    <!-- Keys: row 0 -->
+    <g>
+      <rect x="120" y="116" width="74" height="58" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+      <rect x="202" y="116" width="74" height="58" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+      <rect x="284" y="116" width="74" height="58" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+      <rect x="366" y="116" width="74" height="58" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+      <rect x="448" y="116" width="74" height="58" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+      <rect x="530" y="116" width="74" height="58" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+      <g font-size="14" fill="#1f2328" text-anchor="middle">
+        <text x="157" y="150">Y</text>
+        <text x="239" y="150">U</text>
+        <text x="321" y="150">I</text>
+        <text x="403" y="150">O</text>
+        <text x="485" y="150">P</text>
+        <text x="567" y="150">BKSP</text>
+      </g>
+    </g>
+
+    <!-- Keys: row 1 -->
+    <g>
+      <rect x="120" y="184" width="74" height="58" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+      <rect x="202" y="184" width="74" height="58" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+      <rect x="284" y="184" width="74" height="58" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+      <rect x="366" y="184" width="74" height="58" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+      <rect x="448" y="184" width="74" height="58" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+      <rect x="530" y="184" width="74" height="58" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+      <g font-size="14" fill="#1f2328" text-anchor="middle">
+        <text x="157" y="218">H</text>
+        <text x="239" y="218">J</text>
+        <text x="321" y="218">K</text>
+        <text x="403" y="218">L</text>
+        <text x="485" y="218">;</text>
+        <text x="567" y="218">'</text>
+      </g>
+    </g>
+
+    <!-- Keys: row 2 -->
+    <g>
+      <rect x="120" y="252" width="74" height="58" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+      <rect x="202" y="252" width="74" height="58" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+      <rect x="284" y="252" width="74" height="58" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+      <rect x="366" y="252" width="74" height="58" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+      <rect x="448" y="252" width="74" height="58" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+      <rect x="530" y="252" width="74" height="58" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+      <g font-size="14" fill="#1f2328" text-anchor="middle">
+        <text x="157" y="286">N</text>
+        <text x="239" y="286">M</text>
+        <text x="321" y="286">,</text>
+        <text x="403" y="286">.</text>
+        <text x="485" y="286">/</text>
+        <text x="567" y="286">ESC</text>
+      </g>
+    </g>
+
+    <!-- Thumb keys: columns D0..D3 -->
+    <g>
+      <rect x="120" y="340" width="74" height="58" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+      <rect x="202" y="340" width="74" height="58" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+      <rect x="284" y="340" width="74" height="58" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+      <rect x="366" y="340" width="74" height="58" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+      <g font-size="14" fill="#1f2328" text-anchor="middle">
+        <text x="157" y="374">RSE</text>
+        <text x="239" y="374">ENT</text>
+        <text x="321" y="374">RALT</text>
+        <text x="403" y="374">RGUI</text>
+      </g>
+    </g>
+
+    <!-- Unused cells in the thumb row -->
+    <g>
+      <rect x="448" y="340" width="74" height="58" rx="8" fill="none" stroke="#d0d7de" stroke-dasharray="4 4"/>
+      <rect x="530" y="340" width="74" height="58" rx="8" fill="none" stroke="#d0d7de" stroke-dasharray="4 4"/>
+      <g font-size="12" fill="#8c959f" text-anchor="middle">
+        <text x="485" y="374">unused</text>
+        <text x="567" y="374">unused</text>
+      </g>
+    </g>
+
+    <!-- Note -->
+    <line x1="32" y1="428" x2="728" y2="428" stroke="#eaeef2" stroke-width="1"/>
+    <text x="32" y="452" font-size="14" fill="#57606a">Both halves use these pins. D0 is the inner (index) column on each; the left half is</text>
+    <text x="32" y="472" font-size="14" fill="#57606a">mirrored, so its columns run the other way round. Diode bands face the column.</text>
+  </g>
+</svg>
