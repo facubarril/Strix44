@@ -47,11 +47,11 @@ live-editable from [ZMK Studio](https://zmk.studio) over USB.
 - [Credits](#credits)
 - [License](#license)
 
+## Specs
+
 <p align="center">
   <img src="assets/strix44-wireframe.svg" alt="Top-view wireframe of one Strix44 half showing the 22-key Corne layout, pointing device area, power switch and reset button" width="100%">
 </p>
-
-## Specs
 
 | Spec | Value |
 | --- | --- |
