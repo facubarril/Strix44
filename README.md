@@ -331,7 +331,8 @@ the right, `RSE`, `ENT`, `RALT`, `RGUI` from inside out. The small key to the
 right of each panel is the encoder push, `RC(4,0)`, outside the matrix: `MUTE`
 on every layer, because the other two layers pass it through.
 
-Turning the encoder does volume up and down on every layer.
+Turning the encoder clockwise raises the volume and counter-clockwise lowers it
+on every layer.
 
 You do not need to edit the keymap file to change the layout: see
 [ZMK Studio](#zmk-studio) below. The file in

@@ -26,8 +26,8 @@
                        &kp LALT  &kp LGUI  &kp SPACE  &mo 1   &mo 2  &kp RET  &kp RALT  &kp RGUI  &kp C_MUTE
             >;
 
-            // Rotary encoder (left half): volume up / down.
-            sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
+            // Rotary encoder (left half): clockwise volume up, counter-clockwise down.
+            sensor-bindings = <&inc_dec_kp C_VOL_DN C_VOL_UP>;
         };
 
         lower_layer {
@@ -44,7 +44,7 @@
                                     &kp LALT   &kp LGUI   &kp SPACE  &trans      &trans  &kp RET  &kp RALT  &kp RGUI  &trans
             >;
 
-            sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
+            sensor-bindings = <&inc_dec_kp C_VOL_DN C_VOL_UP>;
         };
 
         raise_layer {
@@ -61,7 +61,7 @@
                              &kp LALT   &kp LGUI   &kp SPACE   &studio_unlock   &studio_unlock   &kp RET   &kp RALT  &kp RGUI  &trans
             >;
 
-            sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
+            sensor-bindings = <&inc_dec_kp C_VOL_DN C_VOL_UP>;
         };
     };
 };
