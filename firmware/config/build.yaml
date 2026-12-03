@@ -33,17 +33,5 @@ include:
   # cirque-input-module pin in config/west.yml).
   - board: nice_nano_v2
     shield: strix44_right
-  # Right half, debug: same firmware plus USB logging with the input driver at
-  # debug level, to see what the Pinnacle answers during init. Plugged into USB,
-  # read the new /dev/ttyACM device. Not needed once the trackpad is healthy.
-  #
-  # INPUT_LOG_LEVEL itself has no prompt: it follows LOG_DEFAULT_LEVEL. The
-  # level is picked through the INPUT_LOG_LEVEL_CHOICE choice, so the knob is
-  # INPUT_LOG_LEVEL_DBG (passing -DCONFIG_INPUT_LOG_LEVEL=4 is rejected).
-  - board: nice_nano_v2
-    shield: strix44_right
-    snippet: zmk-usb-logging
-    artifact-name: strix44_right_debug
-    cmake-args: -DCONFIG_INPUT_LOG_LEVEL_DBG=y
   - board: nice_nano_v2
     shield: settings_reset

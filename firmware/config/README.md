@@ -66,21 +66,10 @@ The build runs on GitHub Actions with the matrix in `build.yaml`:
 | --------------------- | ------------------------------------------------------ |
 | `strix44_left`        | central, with the `studio-rpc-usb-uart` snippet         |
 | `strix44_right`       | peripheral, the daily-driver firmware                   |
-| `strix44_right_debug` | peripheral + `zmk-usb-logging` + `INPUT_LOG_LEVEL_DBG`  |
 | `settings_reset`      | wipes stored settings (for re-pairing)                  |
 
 To flash: double-tap reset on the board, a `NICENANO` volume appears, drag the
 `.uf2` onto it.
-
-The debug build exposes its log over USB:
-
-```sh
-while :; do cat /dev/serial/by-id/usb-ZMK_Project_*-if00; sleep 0.5; done
-```
-
-To log the input driver at debug level you have to use the
-`CONFIG_INPUT_LOG_LEVEL_DBG=y` choice; `-DCONFIG_INPUT_LOG_LEVEL=4` is rejected
-because the symbol has no prompt.
 
 ## Power and sleep
 

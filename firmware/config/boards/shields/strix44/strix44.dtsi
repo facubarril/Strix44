@@ -39,9 +39,8 @@ RC(2,0) RC(2,1) RC(2,2) RC(2,3) RC(2,4) RC(2,5)  RC(2,6) RC(2,7) RC(2,8) RC(2,9)
     };
 
     // Physical layout with key positions (needed for ZMK Studio to render
-    // the keyboard). Positions are the standard Corne 6-column layout, with
-    // the 4th thumb key added per side. TODO: refine once you finalize the
-    // physical layout / case.
+    // the keyboard). Positions match the 3D-printed case: a standard Corne
+    // 6-column layout with a 4th thumb key added per side.
     physical_layout0: physical_layout_0 {
         compatible = "zmk,physical-layout";
         display-name = "Default";
@@ -96,7 +95,6 @@ RC(2,0) RC(2,1) RC(2,2) RC(2,3) RC(2,4) RC(2,5)  RC(2,6) RC(2,7) RC(2,8) RC(2,9)
     };
 
     // Rotary encoder (left half only).
-    // TODO: replace these placeholder pins with your actual encoder wiring.
     left_encoder: left_encoder {
         compatible = "alps,ec11";
         a-gpios = <&gpio0 2  (GPIO_ACTIVE_HIGH | GPIO_PULL_UP)>; // encoder A = D19 = P0.02
