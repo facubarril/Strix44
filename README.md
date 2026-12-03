@@ -18,6 +18,10 @@ study and adapt it under the license and third-party notices below.
 Once it is built you do not reflash it to change the layout: the keymap is
 live-editable from [ZMK Studio](https://zmk.studio) over USB.
 
+<p align="center">
+  <img src="assets/strix44-wireframe.svg" alt="Top-view wireframe of one Strix44 half showing the 22-key Corne layout, pointing device area, power switch and reset button" width="100%">
+</p>
+
 > [!NOTE]
 > **Written with AI.** The text of these READMEs and the firmware (the ZMK
 > config and the trackpad driver patch) were produced with the help of an AI

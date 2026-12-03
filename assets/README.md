@@ -6,6 +6,7 @@ Images used by the READMEs.
 
 | File | What it shows |
 | --- | --- |
+| `strix44-main.jpg` | main presentation photo of both finished halves |
 | `strix44-pair-angled.jpg` | both halves finished, light blue left with the encoder knob, orange right with the trackpad |
 | `strix44-pair-top.jpg` | the same pair from above, showing the stagger and the thumb clusters |
 | `right-half-plate.jpg` | the right half assembled: switch plate screwed onto the base with the three M3 screws |
@@ -33,6 +34,7 @@ and leave the background alone: the grid is what makes the orientation readable.
 
 | File | What it shows |
 | --- | --- |
+| `strix44-wireframe.svg` | a top-view presentation of one half: 22-key Corne layout, pointing device area, power switch and reset |
 | `wiring-matrix.svg` | the 4×6 matrix of the right half: rows `D6`–`D9`, columns `D0`–`D5`, thumb row |
 | `wiring-matrix-left.svg` | the same matrix on the left half, columns mirrored (`D5` pinky → `D0` index) |
 | `wiring-rows.svg` | the four row buses, one per row, each ending on its nice!nano pin |

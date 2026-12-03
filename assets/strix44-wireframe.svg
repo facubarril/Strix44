@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 852" width="1400" height="852" role="img" aria-labelledby="wfTitle wfDesc">
+  <title id="wfTitle">Strix44 top-view wireframe, left half</title>
+  <desc id="wfDesc">Top view of one Strix44 half, traced from the case CAD: 22 keys in a Corne-style layout (an 18-key staggered matrix plus 4 thumb keys), a rotary encoder below the Strix44 logo (a trackpad on the right half), and the triangular power switch and reset button.</desc>
+
+  <rect x="0.5" y="0.5" width="1399" height="851" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+
+  <g font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+
+    <!-- Header -->
+    <text x="50" y="62" font-size="28" font-weight="700" fill="#1f2328">Strix44 · one half, top view</text>
+    <text x="50" y="92" font-size="16" fill="#57606a">22 keys per half, Corne-style: 18-key staggered matrix + 4 thumb keys</text>
+    <rect x="1262" y="40" width="106" height="24" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text x="1315" y="57" font-size="12" font-weight="600" fill="#57606a" text-anchor="middle">LEFT HALF</text>
+
+    <!-- ============ Keyboard: traced from stls/L (1 mm = 5 px) ============ -->
+    <!-- Case -->
+    <path d="M60.0 522.0 L60.3 203.2 L61.4 196.7 L64.9 190.4 L70.2 186.0 L76.7 183.6 L162.7 178.8 L255.3 175.8 L322.9 175.0 L494.1 175.0 L574.7 175.6 L659.5 177.4 L749.3 180.5 L816.0 184.0 L821.4 186.2 L825.9 189.7 L829.4 194.7 L831.2 200.3 L831.4 285.7 L843.3 294.6 L852.2 303.0 L858.5 310.0 L867.7 322.7 L874.0 333.8 L877.9 342.6 L881.2 351.6 L885.5 370.2 L887.0 388.8 L886.4 400.9 L885.0 411.2 L830.4 667.9 L827.4 673.0 L824.0 676.3 L755.6 728.3 L751.4 730.8 L746.6 732.2 L742.6 732.4 L738.2 731.7 L734.0 730.0 L730.4 727.5 L706.1 697.0 L691.9 682.0 L672.5 664.6 L651.0 648.7 L628.5 635.0 L612.7 627.1 L588.3 617.0 L563.3 609.3 L536.6 603.9 L507.8 600.8 L491.6 600.3 L406.1 600.5 L78.3 559.3 L75.5 557.7 L73.1 554.9 L60.8 525.9 Z" fill="#f6f8fa" stroke="#1f2328" stroke-width="2.5" stroke-linejoin="round"/>
+    <!-- Inner edge of the rim / switch plate -->
+    <path d="M359.0 199.3 L79.0 199.3 L77.2 199.7 L75.4 201.6 L74.7 505.3 L75.2 507.1 L77.0 508.9 L78.7 509.3 L307.5 509.5 L411.0 585.5 L501.5 585.7 L519.2 586.7 L537.1 588.9 L562.9 593.9 L581.8 599.2 L605.8 607.8 L622.7 615.4 L639.1 623.9 L655.0 633.5 L670.2 644.0 L684.8 655.6 L700.2 669.4 L712.9 682.4 L728.9 701.2 L739.9 716.4 L742.1 718.0 L743.9 718.1 L745.7 717.4 L816.4 663.3 L870.2 409.9 L871.8 398.8 L872.2 387.9 L871.6 377.6 L868.5 360.8 L862.8 344.7 L855.7 331.3 L849.6 322.5 L839.6 311.2 L831.8 304.2 L817.2 293.6 L816.7 291.6 L816.7 203.3 L816.3 201.6 L815.1 200.1 L812.7 199.3 L463.0 199.3 L461.4 198.9 L459.4 197.1 L458.7 192.1 L457.9 191.0 L455.0 189.7 L367.0 189.7 L364.3 190.8 L363.4 192.0 L362.7 196.9 L360.8 198.8 Z" fill="#ffffff" stroke="#8c959f" stroke-width="1.5" stroke-linejoin="round"/>
+    <!-- Slot through the case -->
+    <path d="M91.0 546.0 L343.2 577.5 L346.8 577.3 L350.6 575.4 L353.2 572.3 L354.3 569.0 L354.3 566.2 L353.5 563.4 L350.3 559.6 L305.3 526.3 L302.5 524.8 L299.4 524.3 L91.4 524.3 L87.7 525.0 L84.4 527.2 L81.6 532.4 L81.9 537.1 L84.4 542.3 L88.2 545.3 Z" fill="#eaeef2" stroke="#57606a" stroke-width="1.5" stroke-linejoin="round"/>
+
+    <!-- Screws -->
+    <g fill="#ffffff" stroke="#8c959f" stroke-width="1.2"><circle cx="172.9" cy="411.4" r="10.0"/><circle cx="703.2" cy="524.2" r="10.0"/><circle cx="458.6" cy="292.4" r="10.0"/></g>
+
+    <!-- Logo, cut into the plate -->
+    <path d="M760.7 254.0 L757.5 261.9 L765.7 261.9 L777.2 233.7 L769.0 233.7 L763.4 247.6 L758.0 247.6 L763.7 233.7 L757.8 233.7 L756.2 234.2 L755.0 235.6 L747.2 254.0 Z M706.0 254.0 L713.3 236.1 L715.3 235.8 L716.1 235.3 L721.3 230.2 L719.1 229.3 L716.2 229.0 L708.0 229.0 L697.8 254.0 Z M665.6 235.8 L665.9 237.4 L666.6 238.8 L668.6 241.0 L672.5 244.2 L672.9 245.2 L672.8 245.7 L672.2 246.9 L671.7 247.6 L670.1 248.2 L669.6 248.1 L669.3 247.7 L669.4 246.2 L669.7 245.1 L669.5 244.4 L668.2 243.9 L661.4 243.9 L660.7 246.2 L660.6 248.3 L660.9 250.1 L661.8 251.6 L663.1 252.8 L664.9 253.7 L667.1 254.2 L669.6 254.4 L673.8 254.1 L677.0 253.0 L679.3 251.0 L681.0 247.9 L681.7 245.7 L681.7 243.9 L680.7 240.9 L678.7 238.7 L675.7 236.3 L674.6 235.0 L674.6 234.0 L675.1 232.9 L675.7 232.1 L677.2 231.5 L677.5 231.6 L677.9 231.8 L678.1 232.1 L678.0 232.8 L677.6 234.9 L677.9 235.5 L679.1 235.8 L686.0 235.8 L686.6 233.5 L686.8 231.5 L686.4 229.7 L685.6 228.2 L684.2 227.0 L682.5 226.1 L680.3 225.5 L677.7 225.3 L673.5 225.6 L670.3 226.7 L668.0 228.8 L666.3 231.8 L665.7 234.0 Z M781.1 235.6 L773.2 254.0 L786.8 254.0 L783.5 261.9 L791.8 261.9 L803.3 233.7 L795.0 233.7 L789.4 247.6 L784.1 247.6 L789.7 233.7 L783.9 233.7 L782.2 234.2 Z M734.3 241.5 L722.9 254.0 L729.7 254.0 L731.6 253.6 L733.1 252.5 L735.7 249.7 L736.2 252.4 L736.9 253.5 L738.8 254.0 L744.5 254.0 L742.6 242.3 L754.8 229.0 L747.5 229.0 L746.1 229.3 L744.9 230.1 L741.2 234.1 L740.6 230.7 L739.9 229.5 L738.7 229.0 L732.2 229.0 Z M721.3 254.0 L730.4 231.5 L731.5 229.0 L723.3 229.0 L713.1 254.0 Z M691.9 225.8 L680.4 254.0 L688.6 254.0 L694.8 238.7 L701.6 238.7 L704.3 232.1 L697.5 232.1 L700.9 223.9 L694.7 223.9 L693.0 224.4 Z" fill="#57606a" fill-rule="evenodd"/>
+
+    <!-- Rotary encoder knob -->
+    <circle cx="755.9" cy="392.0" r="94.0" fill="#eaeef2" stroke="#57606a" stroke-width="2"/>
+    <circle cx="755.9" cy="392.0" r="84.0" fill="none" stroke="#8c959f" stroke-width="1.2" stroke-dasharray="5 5"/>
+
+    <!-- Power switch (top) and reset button (bottom) -->
+    <g fill="#fff1e5" stroke="#d97706" stroke-width="2" stroke-linejoin="round">
+      <path d="M752.7 516.0 L832.4 496.4 L832.8 497.2 L822.8 544.7 L780.8 555.1 L752.1 516.9 Z"/>
+      <path d="M812.8 589.6 L808.2 590.8 L807.5 590.6 L784.7 560.3 L821.4 551.2 L813.4 589.0 Z"/>
+    </g>
+
+    <!-- 18-key matrix -->
+    <g fill="#ffffff" stroke="#57606a" stroke-width="1.5">
+      <rect x="-43.5" y="-41.0" width="87.0" height="82.0" rx="11.0" transform="translate(125.3 363.8) rotate(-0.00)"/>
+      <rect x="-43.5" y="-41.0" width="87.0" height="82.0" rx="11.0" transform="translate(125.3 268.6) rotate(-0.00)"/>
+      <rect x="-43.5" y="-41.0" width="87.0" height="82.0" rx="11.0" transform="translate(125.3 459.1) rotate(-0.00)"/>
+      <rect x="-43.5" y="-41.0" width="87.0" height="82.0" rx="11.0" transform="translate(220.5 363.8) rotate(-0.00)"/>
+      <rect x="-43.5" y="-41.0" width="87.0" height="82.0" rx="11.0" transform="translate(220.5 459.1) rotate(-0.00)"/>
+      <rect x="-43.5" y="-41.0" width="87.0" height="82.0" rx="11.0" transform="translate(220.5 268.6) rotate(-0.00)"/>
+      <rect x="-43.5" y="-41.0" width="87.0" height="82.0" rx="11.0" transform="translate(315.8 344.8) rotate(-0.00)"/>
+      <rect x="-43.5" y="-41.0" width="87.0" height="82.0" rx="11.0" transform="translate(315.8 440.0) rotate(-0.00)"/>
+      <rect x="-43.5" y="-41.0" width="87.0" height="82.0" rx="11.0" transform="translate(315.8 249.5) rotate(-0.00)"/>
+      <rect x="-43.5" y="-41.0" width="87.0" height="82.0" rx="11.0" transform="translate(411.0 430.5) rotate(-0.00)"/>
+      <rect x="-43.5" y="-41.0" width="87.0" height="82.0" rx="11.0" transform="translate(411.0 240.0) rotate(-0.00)"/>
+      <rect x="-43.5" y="-41.0" width="87.0" height="82.0" rx="11.0" transform="translate(411.0 335.2) rotate(-0.00)"/>
+      <rect x="-43.5" y="-41.0" width="87.0" height="82.0" rx="11.0" transform="translate(506.3 249.5) rotate(-0.00)"/>
+      <rect x="-43.5" y="-41.0" width="87.0" height="82.0" rx="11.0" transform="translate(506.3 440.0) rotate(-0.00)"/>
+      <rect x="-43.5" y="-41.0" width="87.0" height="82.0" rx="11.0" transform="translate(506.3 344.8) rotate(-0.00)"/>
+      <rect x="-43.5" y="-41.0" width="87.0" height="82.0" rx="11.0" transform="translate(601.5 354.3) rotate(-0.00)"/>
+      <rect x="-43.5" y="-41.0" width="87.0" height="82.0" rx="11.0" transform="translate(601.5 259.0) rotate(-0.00)"/>
+      <rect x="-43.5" y="-41.0" width="87.0" height="82.0" rx="11.0" transform="translate(601.5 449.5) rotate(-0.00)"/>
+    </g>
+
+    <!-- 4 thumb keys -->
+    <g fill="#ffffff" stroke="#57606a" stroke-width="1.5">
+      <rect x="-43.5" y="-47.2" width="87.0" height="94.5" rx="11.0" transform="translate(458.6 535.3) rotate(-0.00)"/>
+      <rect x="-43.5" y="-47.2" width="87.0" height="94.5" rx="11.0" transform="translate(570.6 545.5) rotate(15.00)"/>
+      <rect x="-43.5" y="-63.2" width="87.0" height="126.3" rx="11.0" transform="translate(679.9 568.5) rotate(30.00)"/>
+      <rect x="-43.5" y="-47.2" width="87.0" height="94.5" rx="11.0" transform="translate(752.4 649.1) rotate(-37.25)"/>
+    </g>
+
+    <!-- ============ Callouts ============ -->
+    <g fill="none" stroke="#57606a" stroke-width="2" stroke-linecap="round">
+      <path d="M81.8 150 L81.8 140 L645.0 140 L645.0 150"/>
+      <path d="M363.4 140 L363.4 130"/>
+      <path d="M411.1 747.4 L411.1 757.4 L812.4 757.4 L812.4 747.4"/>
+      <path d="M611.8 757.4 L611.8 767.4"/>
+    </g>
+    <text x="363.4" y="120" font-size="17" font-weight="700" fill="#1f2328" text-anchor="middle">Key matrix · 18 keys</text>
+    <text x="611.8" y="790.4" font-size="17" font-weight="700" fill="#1f2328" text-anchor="middle">Thumb cluster · 4 keys</text>
+
+    <g fill="none" stroke="#57606a" stroke-width="2">
+      <path d="M813.7 351.6 L930 250 L960 250"/>
+      <path d="M796.6 525.7 L930 450 L960 450"/>
+      <path d="M805.9 568.7 L930 600 L960 600"/>
+    </g>
+    <g fill="#57606a">
+      <circle cx="813.7" cy="351.6" r="5"/>
+      <circle cx="796.6" cy="525.7" r="5"/>
+      <circle cx="805.9" cy="568.7" r="5"/>
+    </g>
+
+    <text x="975" y="236" font-size="19" font-weight="700" fill="#1f2328">Rotary encoder</text>
+    <text x="975" y="260" font-size="19" font-weight="700" fill="#1f2328">/ Trackpad</text>
+    <text x="975" y="286" font-size="15" fill="#57606a">EC11 with push button on the left half,</text>
+    <text x="975" y="306" font-size="15" fill="#57606a">Cirque trackpad on the right half</text>
+
+    <text x="975" y="446" font-size="19" font-weight="700" fill="#1f2328">Power switch</text>
+    <text x="975" y="472" font-size="15" fill="#57606a">Latching push button, on / off</text>
+
+    <text x="975" y="596" font-size="19" font-weight="700" fill="#1f2328">Reset button</text>
+    <text x="975" y="622" font-size="15" fill="#57606a">Tact switch on the nice!nano reset pads</text>
+  </g>
+</svg>
