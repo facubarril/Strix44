@@ -6,14 +6,14 @@ the bed — [Case parts](#case-parts) has a screenshot of the plate.
 
 ## What to print per half
 
-| Part | Left | Right | Notes |
-| --- | :---: | :---: | --- |
-| `L/Base.stl` · `R/Base.stl` | ✓ | ✓ | bottom shell; holds the nice!nano, the battery and the M3 inserts |
-| `L/Matrix.stl` · `R/Matrix.stl` | ✓ | ✓ | switch plate, one per half |
-| `L/On-Off Btn.stl` · `R/On-Off Btn.stl` | ✓ | ✓ | cap for the latching power button |
-| `L/Reset Btn.stl` · `R/Reset Btn.stl` | ✓ | ✓ | cap that reaches the 6 × 6 mm reset tact switch through the case |
-| `Encoder Knob.stl` | ✓ | ✓ | knob for the EC11; on the right, only if you skip the trackpad |
-| `Trackpad Stopper.stl` | — | ✓ | holds the Cirque module in place |
+| Part                                    | Left | Right | Notes                                                             |
+| --------------------------------------- |:----:|:-----:| ----------------------------------------------------------------- |
+| `L/Base.stl` · `R/Base.stl`             | ✓    | ✓     | bottom shell; holds the nice!nano, the battery and the M3 inserts |
+| `L/Matrix.stl` · `R/Matrix.stl`         | ✓    | ✓     | switch plate, one per half                                        |
+| `L/On-Off Btn.stl` · `R/On-Off Btn.stl` | ✓    | ✓     | cap for the latching power button                                 |
+| `L/Reset Btn.stl` · `R/Reset Btn.stl`   | ✓    | ✓     | cap that reaches the 6 × 6 mm reset tact switch through the case  |
+| `Encoder Knob.stl`                      | ✓    | ✓     | knob for the EC11; on the right, only if you skip the trackpad    |
+| `Trackpad Stopper.stl`                  | —    | ✓     | holds the Cirque module in place                                  |
 
 `L/` and `R/` are **mirror images**. The right half was designed first and the
 left one is its mirror, so every part has a counterpart on the other side. They
@@ -25,14 +25,14 @@ print one of each.
 There is no shipped slicer profile for the case, only for the keycaps. These
 settings work well on an Ender-3 class printer with a 0.4 mm nozzle:
 
-| Setting | Value |
-| --- | --- |
-| Layer height | 0.2 mm |
-| Walls | 3 |
-| Top / bottom shells | 4 |
-| Infill | 20–30 %, gyroid |
-| Supports | none |
-| Material | PLA or PETG |
+| Setting             | Value           |
+| ------------------- | --------------- |
+| Layer height        | 0.2 mm          |
+| Walls               | 3               |
+| Top / bottom shells | 4               |
+| Infill              | 20–30 %, gyroid |
+| Supports            | none            |
+| Material            | PLA or PETG     |
 
 Every part prints without supports. The only preparation is turning the pieces
 over: most are exported in their assembly position, so they arrive standing up
@@ -57,6 +57,14 @@ knob and the stopper face-down, the two button caps upright.
 The case in the photos is PLA. Matte filament hides layer lines better than
 glossy, and the surface finish survives the inserts better.
 
+## Angled feets
+
+The last adition to the case are angles feets. They're the first iteration for proof of concept and for me to try them out, check if I like them and the angle - wich is 10 deg. So I know they look horrible, but I wanted to still make them available for anyone who whants to try them. I will probably improve them in a near future.
+
+For them I used two M3 × 3 × 4 inserts on the backside of the base, and two M3 x 7 mm screws. I recomend to screw them slowly until you break the caps of the base, or just use smaller screws if you have.
+
+![OrcaSlicer plate with the right half's parts: base, switch plate, encoder knob, trackpad stopper and the two button caps, all turned to sit flat](../assets/angled-feets.jpg)
+
 ## Heat-set inserts
 
 There are five M3 insert positions per half: three under the switch plate, and
@@ -79,14 +87,14 @@ turns the layer lines vertical, running across the top of the cap instead of
 along it, so the weak direction of the print ends up away from both the stem and
 your fingertip.
 
-| File | Caps per half |
-| --- | --- |
-| `nijuni_angled.step` | 12 |
-| `nijuni_flat.stl` | 6 |
-| `nijuni_home.stl` | 1 |
-| `nijuni_thumb_short.stl` | 3 |
-| `nijuni_thumb_long.stl` | 1 |
-| **Total** | **23** |
+| File                     | Caps per half |
+| ------------------------ | ------------- |
+| `nijuni_angled.step`     | 12            |
+| `nijuni_flat.stl`        | 6             |
+| `nijuni_home.stl`        | 1             |
+| `nijuni_thumb_short.stl` | 3             |
+| `nijuni_thumb_long.stl`  | 1             |
+| **Total**                | **23**        |
 
 That is 22 keys plus one spare. `Print profile - one side.3mf` already has all
 of them laid out on two plates, oriented, with the supports painted — open it in
