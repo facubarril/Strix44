@@ -133,10 +133,10 @@ one you like.
   leave the other three pins unconnected; any 8 × 8 mm latching DPDT button will
   do if you cannot find that exact part.
 - **Encoder.** EC11 shafts come in several lengths, and most are too long for
-  the knob: on the build in the photos the shaft was cut about **4 mm** shorter
-  with a hacksaw. Your encoder may end up a different length, so the grip of
-  `Encoder Knob.stl` may need adjusting to fit it — see
-  [`stls/README.md`](stls/README.md#encoder-knob).
+  the knob: the build in the photos uses one with a **15 mm** shaft, cut about
+  4 mm shorter with a hacksaw, which leaves about **11 mm**. Yours may end up
+  a different length, so the grip of `Encoder Knob.stl` may need adjusting to
+  fit it — see [`stls/README.md`](stls/README.md#encoder-knob).
 - **Reset button.** A 6 × 6 × 5.1 mm tact switch with **two** legs, soldered
   across the reset pads on the back of the nice!nano. The four-leg version is
   the common one but it does not sit flat on the pads.

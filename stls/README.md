@@ -60,9 +60,9 @@ glossy, and the surface finish survives the inserts better.
 ## Encoder knob
 
 The knob is a press fit on the EC11's D-shaped shaft. EC11 encoders are sold
-with several shaft lengths, and most are too long for this knob: on the build
-in the photos the shaft was cut about **4 mm** shorter with a hacksaw, and the
-knob is sized for that.
+with several shaft lengths, and most are too long for this knob: the build in
+the photos uses one with a **15 mm** shaft, cut about 4 mm shorter with a
+hacksaw. That leaves about **11 mm**, and the knob is sized for that.
 
 Measure your shaft before you print. If it ends up longer or shorter, the grip
 of the knob — the depth of the shaft hole — may need adjusting so the knob seats
