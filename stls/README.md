@@ -95,6 +95,9 @@ Melt them in from the inside of the base with a soldering iron set around
 250 °C, straight and level, and let them cool before you test the screw. A
 crooked insert makes the plate sit proud on one corner.
 
+This is the only step where the iron should touch the base. Do all the wiring
+[outside the case](../README.md#2-wire-it).
+
 ## Keycaps
 
 The keycaps are a remix of the [Nijuni keycaps by Dr. Agon

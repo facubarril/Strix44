@@ -173,6 +173,18 @@ a keyboard, watch Joe Scotto's
 [hand-wiring walkthrough](https://www.youtube.com/watch?v=hjml-K-pV4E&list=PLBD2IS_t_iWa8je2CEx1DR3BNfuu5ajdQ&index=1&t=732s)
 first — it covers tinning, diode orientation, and how to keep the matrix tidy.
 
+> [!IMPORTANT]
+> **Solder outside the case.** Whenever you can, place the parts in the base
+> without soldering, measure and cut each wire to length, then take everything
+> out and solder on the bench. There is little room inside, and the iron melts
+> the printed plastic on contact.
+>
+> The switches are the exception: they are soldered clipped into the switch
+> plate, but with the plate off the base. Keep the iron away from the plastic.
+
+Leave a little slack when you measure, enough to open the keyboard with the
+plate and the base side by side.
+
 ### 3. Flash the firmware
 
 The prebuilt files in [`firmware/flash/`](firmware/flash/) are ready to use:
@@ -191,12 +203,17 @@ not, flash `settings_reset` on both and start over.
 
 ### 4. Assemble
 
-Solder the switches into the plate, then screw the plate to the base with three
-M3 × 7 mm screws per half into the heat-set inserts.
+By this point everything should already be soldered, [outside the
+case](#2-wire-it): here you only put the parts in place. Once they are in, screw
+the plate to the base with three M3 × 7 mm screws per half into the heat-set
+inserts.
 
 <p align="center">
   <img src="assets/right-half-plate.jpg" alt="The right half with its switch plate screwed onto the base, three M3 screws visible" width="100%">
 </p>
+
+The encoder sits in its pocket on the floor of the base, with its pins
+[straightened flat against the case and its side tabs cut off](#encoder).
 
 The battery and the nice!nano sit in the base; the trackpad is held by the
 stopper on the right half.
@@ -292,15 +309,41 @@ phantom movement.
 The encoder is not part of the matrix. It needs three pins, and they are the
 same three on either half:
 
+<p align="center">
+  <img src="assets/wiring-encoder.svg" alt="EC11 encoder wiring, seen from below: Out A to D19, GND to GND and Out B to D20 on the three-pin side; Switch to D21 and GND to GND on the two-pin side. The two wide side tabs are cut off. A side view shows the pins straightened flat against the base" width="100%">
+</p>
+
 | Encoder | nice!nano | |
 | --- | --- | --- |
-| `A` | `D19` | |
-| `B` | `D20` | |
-| push, one leg | `D21` | read with a pull-up |
-| `C` (common) | `GND` | |
-| push, other leg | `GND` | |
+| `Out A` | `D19` | three-pin side, outer pin |
+| `GND` | `GND` | three-pin side, middle pin; `C` or *common* in some datasheets |
+| `Out B` | `D20` | three-pin side, other outer pin |
+| `Switch` | `D21` | two-pin side, read with a pull-up |
+| `GND` | `GND` | two-pin side |
 
-The push button is wired as a direct GPIO key in the shield overlay — on the
+**Straighten the pins before you solder.** The encoder sits in a pocket on the
+floor of the base, open on the two sides where the pins come out. They ship
+pointing down, so bend them outward with pliers until they stick straight out
+and lie flat against the case; otherwise the encoder does not sit flat. Do it
+gently and only once: the pins snap if you work them back and forth.
+
+**Cut off the two wide metal tabs** on the other two sides. They are only there
+to anchor the encoder to a PCB, carry no signal, and get in the way of the
+pocket walls. Flush cutters are enough.
+
+**Solder it outside the case.** Put the encoder in its pocket to measure the
+wires, then take it out to solder them: the pins end up right against the
+plastic of the base.
+
+The two pins on the switch side are interchangeable. `Out A` and `Out B` are
+not: if the knob turns the volume the wrong way, swap those two wires.
+
+**Optional: remove the steps.** If you prefer a knob that turns smoothly, without
+the clicks (*detents*), they are easy to remove from an EC11. This
+[video by DaveandSueB](https://www.youtube.com/watch?v=YYPsISzesLs) shows how. Do
+it before you solder the encoder; the wiring and the firmware stay the same.
+
+The `Switch` pin is wired as a direct GPIO key in the shield overlay — on the
 left half in the shipped firmware — so it gets its own matrix position, `RC(4,0)`,
 outside the 4×6 grid. In the keymap it is bound to `C_MUTE`, so pressing the knob
 mutes the host.
@@ -322,6 +365,9 @@ Do not use the JST connector on the board together with the button: the
 connector and the `B+`/`GND` pads are the same net, so the board would stay
 powered with the button off. Pick one. The `B+`/`GND` pads are the ones that let
 you switch the power.
+
+Solder the buttons and the battery wires [outside the case](#2-wire-it) too:
+measure them in place first, then take them out.
 
 The reset switch is a 6 × 6 × 5.1 mm tact switch soldered across the two reset
 pads on the back of the nice!nano. The printed `Reset Btn.stl` is the cap that

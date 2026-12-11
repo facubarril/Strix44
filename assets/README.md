@@ -41,6 +41,7 @@ and leave the background alone: the grid is what makes the orientation readable.
 | `wiring-columns.svg` | the six column buses with the keys of each column, ending on `D0`–`D5` |
 | `wiring-diode.svg` | one key, its diode and the `row2col` direction |
 | `wiring-trackpad.svg` | the Cirque TM040040 to nice!nano pinout |
+| `wiring-encoder.svg` | the EC11 pins seen from below, their nice!nano pins, the side tabs to cut, and how to straighten the pins |
 | `keymap.svg` | the three layers side by side, with the encoder push outside the matrix |
 
 `wiring-matrix.svg`, `wiring-matrix-left.svg`, `wiring-rows.svg` and
@@ -64,7 +65,7 @@ Not required, but a build guide is much easier to follow with them:
 - the keycap plate in the slicer, the whole plate rather than one cap;
 - the underside of the plate with the rows and columns finished, before the
   controller goes in;
-- the encoder and its push button wired to `D19`/`D20`/`D21`;
+- the encoder in its pocket, pins straightened, wired to `D19`/`D20`/`D21`;
 - the power button in series with the battery;
 - the reset tact switch soldered across the nice!nano's reset pads;
 - the finished keyboard on a desk, in use.

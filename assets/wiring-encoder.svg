@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 808" width="760" height="808" role="img" aria-labelledby="encTitle encDesc">
+  <title id="encTitle">EC11 rotary encoder to nice!nano wiring</title>
+  <desc id="encDesc">Seen from below with the three-pin side up, the EC11 pins are Out A, GND and Out B from left to right, and Switch and GND on the opposite side. Out A goes to D19, Out B to D20, Switch to D21 and both GND pins to GND. The two wide side tabs are marked to be cut off. A side view shows the pins straightened outward so they lie flat against the base.</desc>
+
+  <rect x="0.5" y="0.5" width="759" height="807" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+
+  <g font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+
+    <!-- Underside view -->
+    <text x="32" y="44" font-size="15" font-weight="600" fill="#1f2328">EC11, seen from below</text>
+    <text x="32" y="64" font-size="13" fill="#57606a">three-pin side up, shaft pointing away from you</text>
+
+    <!-- MCU -->
+    <rect x="520" y="32" width="200" height="440" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text x="620" y="62" font-size="15" font-weight="600" fill="#1f2328" text-anchor="middle">nice!nano v2</text>
+    <text x="620" y="82" font-size="13" fill="#57606a" text-anchor="middle">same pins on either half</text>
+
+    <!-- Wires: three-pin side -->
+    <g fill="none" stroke-width="3" stroke-linejoin="round">
+      <polyline points="169,206 169,112 520,112" stroke="#2563eb"/>
+      <polyline points="200,206 200,144 520,144" stroke="#8c959f"/>
+      <polyline points="231,206 231,176 520,176" stroke="#16a34a"/>
+      <!-- Wires: two-pin side -->
+      <polyline points="231,406 231,424 520,424" stroke="#8c959f"/>
+      <polyline points="169,406 169,456 520,456" stroke="#d97706"/>
+    </g>
+
+    <!-- Mounting tabs -->
+    <rect x="111" y="288" width="16" height="36" rx="3" fill="#d0d7de" stroke="#8c959f"/>
+    <rect x="273" y="288" width="16" height="36" rx="3" fill="#d0d7de" stroke="#8c959f"/>
+
+    <!-- Cut lines -->
+    <g stroke="#dc2626" stroke-width="2" stroke-dasharray="5 4">
+      <line x1="120" y1="276" x2="120" y2="336"/>
+      <line x1="280" y1="276" x2="280" y2="336"/>
+    </g>
+
+    <!-- Pins -->
+    <g fill="#d0d7de" stroke="#57606a">
+      <rect x="164" y="200" width="10" height="36" rx="2"/>
+      <rect x="195" y="200" width="10" height="36" rx="2"/>
+      <rect x="226" y="200" width="10" height="36" rx="2"/>
+      <rect x="164" y="376" width="10" height="36" rx="2"/>
+      <rect x="226" y="376" width="10" height="36" rx="2"/>
+    </g>
+
+    <!-- Body -->
+    <rect x="125" y="231" width="150" height="150" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="2"/>
+    <rect x="143" y="249" width="114" height="114" rx="6" fill="#eaeef2" stroke="#d0d7de"/>
+    <text x="200" y="304" font-size="15" font-weight="600" fill="#1f2328" text-anchor="middle">EC11</text>
+    <text x="200" y="324" font-size="13" fill="#57606a" text-anchor="middle">underside</text>
+
+    <!-- Solder points -->
+    <circle cx="169" cy="206" r="4.5" fill="#1f2328"/>
+    <circle cx="200" cy="206" r="4.5" fill="#1f2328"/>
+    <circle cx="231" cy="206" r="4.5" fill="#1f2328"/>
+    <circle cx="169" cy="406" r="4.5" fill="#1f2328"/>
+    <circle cx="231" cy="406" r="4.5" fill="#1f2328"/>
+
+    <!-- Pin names -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#1f2328">
+      <text x="506" y="105" text-anchor="end">Out A</text>
+      <text x="534" y="117">D19</text>
+      <text x="506" y="137" text-anchor="end">GND</text>
+      <text x="534" y="149">GND</text>
+      <text x="506" y="169" text-anchor="end">Out B</text>
+      <text x="534" y="181">D20</text>
+      <text x="506" y="417" text-anchor="end">GND</text>
+      <text x="534" y="429">GND</text>
+      <text x="506" y="449" text-anchor="end">Switch</text>
+      <text x="534" y="461">D21</text>
+    </g>
+
+    <text x="306" y="302" font-size="13" fill="#57606a">cut off the two wide side tabs:</text>
+    <text x="306" y="320" font-size="13" fill="#57606a">no signal, and they hit the pocket</text>
+
+    <!-- Side view -->
+    <line x1="32" y1="496" x2="728" y2="496" stroke="#eaeef2" stroke-width="1"/>
+    <text x="32" y="526" font-size="15" font-weight="600" fill="#1f2328">Straighten the pins before it goes in the case</text>
+
+    <!-- As sold -->
+    <rect x="188" y="556" width="24" height="60" rx="3" fill="#eaeef2" stroke="#57606a" stroke-width="2"/>
+    <rect x="178" y="604" width="44" height="22" fill="#d0d7de" stroke="#57606a" stroke-width="2"/>
+    <rect x="150" y="626" width="100" height="44" rx="4" fill="#f6f8fa" stroke="#57606a" stroke-width="2"/>
+    <g fill="none" stroke="#d97706" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="150,662 138,662 138,698"/>
+      <polyline points="250,662 262,662 262,698"/>
+    </g>
+    <rect x="60" y="701" width="280" height="10" rx="2" fill="#d0d7de"/>
+    <text x="200" y="734" font-size="13" fill="#57606a" text-anchor="middle">pins down: the encoder does not sit flat</text>
+
+    <!-- Arrow -->
+    <line x1="362" y1="648" x2="388" y2="648" stroke="#8c959f" stroke-width="3" stroke-linecap="round"/>
+    <polygon points="386,640 386,656 400,648" fill="#8c959f"/>
+
+    <!-- Straightened -->
+    <rect x="548" y="587" width="24" height="60" rx="3" fill="#eaeef2" stroke="#57606a" stroke-width="2"/>
+    <rect x="538" y="635" width="44" height="22" fill="#d0d7de" stroke="#57606a" stroke-width="2"/>
+    <rect x="510" y="657" width="100" height="44" rx="4" fill="#f6f8fa" stroke="#57606a" stroke-width="2"/>
+    <g fill="none" stroke="#16a34a" stroke-width="5" stroke-linecap="round">
+      <line x1="509" y1="697" x2="466" y2="697"/>
+      <line x1="611" y1="697" x2="654" y2="697"/>
+    </g>
+    <rect x="420" y="701" width="280" height="10" rx="2" fill="#d0d7de"/>
+    <text x="560" y="734" font-size="13" fill="#57606a" text-anchor="middle">pins straight out, flat against the base</text>
+
+    <!-- Notes -->
+    <line x1="32" y1="756" x2="728" y2="756" stroke="#eaeef2" stroke-width="1"/>
+    <text x="32" y="780" font-size="14" fill="#57606a">Both GND pins go to GND. Switch and its GND are interchangeable; Out A and Out B are not:</text>
+    <text x="32" y="798" font-size="14" fill="#57606a">swap them and the knob turns the volume the wrong way.</text>
+  </g>
+</svg>
