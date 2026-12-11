@@ -44,6 +44,7 @@ live-editable from [ZMK Studio](https://zmk.studio) over USB.
 - [Keymap](#keymap)
 - [ZMK Studio](#zmk-studio)
 - [Trackpad power](#trackpad-power)
+- [Usermods](#usermods)
 - [Credits](#credits)
 - [License](#license)
 
@@ -72,6 +73,7 @@ stls/        3D printable parts, ready to slice
   L/  R/       case parts per half
   keycaps/     keycaps + the OrcaSlicer project
 originals/   editable CAD (STEP and SolidCraft .sc)
+usermods/    modifications shared by other builders
 firmware/
   flash/      prebuilt .uf2 files, ready to drag and drop
   config/     the ZMK config: shields, overlays, keymap
@@ -130,6 +132,11 @@ one you like.
   again off), 8 × 8 mm, DPDT. It is not a slide switch. You use one pole and
   leave the other three pins unconnected; any 8 × 8 mm latching DPDT button will
   do if you cannot find that exact part.
+- **Encoder.** EC11 shafts come in several lengths, and most are too long for
+  the knob: on the build in the photos the shaft was cut about **4 mm** shorter
+  with a hacksaw. Your encoder may end up a different length, so the grip of
+  `Encoder Knob.stl` may need adjusting to fit it — see
+  [`stls/README.md`](stls/README.md#encoder-knob).
 - **Reset button.** A 6 × 6 × 5.1 mm tact switch with **two** legs, soldered
   across the reset pads on the back of the nice!nano. The four-leg version is
   the common one but it does not sit flat on the pads.
@@ -405,6 +412,13 @@ The full measurement, the register-level explanation and the traps of probing
 it with a multimeter are in
 [`firmware/config/README.md`](firmware/config/README.md#the-trackpad-bug-that-never-slept).
 
+## Usermods
+
+[`usermods/`](usermods/) collects modifications made by other builders: a
+different knob, a new case part, a tweaked keymap, anything that worked on a
+real build. If you changed something, open a pull request — see
+[`usermods/README.md`](usermods/README.md) for how to add one.
+
 ## Credits
 
 - **[Joe Scotto](https://www.youtube.com/@joe_scotto)** — hand-wiring videos.
@@ -418,6 +432,8 @@ it with a multimeter are in
   designed for Kailh Choc. The caps in `stls/keycaps/` are a remix for
   MX-compatible stems; get the original if your switches are Choc.
 - **[SolidCraft](https://solidcraft.io)** — the parametric CAD in `originals/`.
+- **James Barnardo** — the [Longhaul](https://www.dafont.com/longhaul.font)
+  typeface used for the keyboard's name on the switch plate.
 
 ## License
 

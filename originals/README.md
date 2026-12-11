@@ -46,6 +46,13 @@ the one you care about is to change a value, watch what moves, and undo.
 
 There is no unit system to convert: the document is in millimetres throughout.
 
+### Font
+
+The keyboard's name on the switch plate uses
+[Longhaul](https://www.dafont.com/longhaul.font) by James Barnardo, from
+dafont.com. Install it before you edit that text, or the CAD will fall back to
+another typeface.
+
 ---
 
 *Written with AI assistance, like the rest of the docs here. It may contain

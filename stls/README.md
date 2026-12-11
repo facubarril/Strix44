@@ -57,6 +57,26 @@ knob and the stopper face-down, the two button caps upright.
 The case in the photos is PLA. Matte filament hides layer lines better than
 glossy, and the surface finish survives the inserts better.
 
+## Encoder knob
+
+The knob is a press fit on the EC11's D-shaped shaft. EC11 encoders are sold
+with several shaft lengths, and most are too long for this knob: on the build
+in the photos the shaft was cut about **4 mm** shorter with a hacksaw, and the
+knob is sized for that.
+
+Measure your shaft before you print. If it ends up longer or shorter, the grip
+of the knob — the depth of the shaft hole — may need adjusting so the knob seats
+firmly without bottoming out or sitting too high. Edit it in
+[`originals/Strix44.sc`](../originals/) and export a new STL. Cut the shaft with
+the encoder unsoldered, and clean the burr off with a file so the knob slides on.
+
+## Switch plate lettering
+
+The *Strix44* name on the switch plate is set in
+[Longhaul](https://www.dafont.com/longhaul.font) by James Barnardo, from
+dafont.com. You only need the font to change or regenerate the lettering in
+the CAD; the STLs already have it.
+
 ## Angled feets
 
 The last adition to the case are angles feets. They're the first iteration for proof of concept and for me to try them out, check if I like them and the angle - wich is 10 deg. So I know they look horrible, but I wanted to still make them available for anyone who whants to try them. I will probably improve them in a near future.
